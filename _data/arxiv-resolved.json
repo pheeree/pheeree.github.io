@@ -17781,5 +17781,88 @@
    "cs.CL",
    "cs.LG"
   ]
+ },
+ "2602.09130": {
+  "title": "UniComp: A Unified Evaluation of Large Language Model Compression via Pruning, Quantization, and Distillation",
+  "authors": [
+   "Jonathan von Rad",
+   "Yong Cao",
+   "Andreas Geiger"
+  ],
+  "published": "2026-02-09",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2306.05685": {
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "authors": [
+   "Lianmin Zheng",
+   "Wei-Lin Chiang",
+   "Ying Sheng",
+   "Siyuan Zhuang",
+   "Zhanghao Wu",
+   "Yonghao Zhuang",
+   "Zi Lin",
+   "Zhuohan Li",
+   "Dacheng Li",
+   "Eric P. Xing",
+   "Hao Zhang",
+   "Joseph E. Gonzalez",
+   "Ion Stoica"
+  ],
+  "published": "2023-06-09",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ]
+ },
+ "2505.13963": {
+  "title": "Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall",
+  "authors": [
+   "Qianli Wang",
+   "Mingyang Wang",
+   "Nils Feldhus",
+   "Simon Ostermann",
+   "Yuan Cao",
+   "Hinrich Schütze",
+   "Sebastian Möller",
+   "Vera Schmitt"
+  ],
+  "published": "2025-05-20",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ]
+ },
+ "2610.27913": {
+  "title": "ACE-Compression: An Ability-Centric Evaluation of Compressed Large Language Models",
+  "authors": [
+   "Jiahui Ning",
+   "Liang Chen",
+   "Yuchen Liang",
+   "Yi Zhang",
+   "Fenglei Fan"
+  ],
+  "published": "2026-10-20",
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ]
+ },
+ "2406.12624": {
+  "title": "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges",
+  "authors": [
+   "Aman Singh Thakur",
+   "Kartik Choudhary",
+   "Venkat Srinik Ramayapally",
+   "Sankaran Vaidyanathan",
+   "Dieuwke Hupkes"
+  ],
+  "published": "2024-06-18",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ]
  }
 }

@@ -6,6 +6,21 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-12] 퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유
+
+- **중심**: Ajay Jaiswal 외. *Compressing LLMs: The Truth is Rarely Pure and Never Simple*. [arXiv:2310.01382](https://arxiv.org/abs/2310.01382) — 분야: cs.CL, cs.LG
+- Lianmin Zheng 외. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. [arXiv:2306.05685](https://arxiv.org/abs/2306.05685) — 분야: cs.CL, cs.AI
+- Aman Singh Thakur 외. *Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges*. [arXiv:2406.12624](https://arxiv.org/abs/2406.12624) — 분야: cs.CL, cs.AI
+- Abhinav Dutta 외. *Accuracy is Not All You Need*. [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — 분야: cs.LG
+- Bishwash Khanal, Jeffery M. Capone. *Evaluating the Impact of Compression Techniques on Task-Specific Performance of Large Language Models*. [arXiv:2409.11233](https://arxiv.org/abs/2409.11233) — 분야: cs.CL
+- Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations*. [arXiv:2411.00640](https://arxiv.org/abs/2411.00640) — 분야: stat.AP, cs.CL
+- Qianli Wang 외. *Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall*. [arXiv:2505.13963](https://arxiv.org/abs/2505.13963) — 분야: cs.CL, cs.LG
+- Jonathan von Rad 외. *UniComp: A Unified Evaluation of Large Language Model Compression via Pruning, Quantization, and Distillation*. [arXiv:2602.09130](https://arxiv.org/abs/2602.09130) — 분야: cs.LG
+- Rui Wen 외. *The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer*. [arXiv:2606.17609](https://arxiv.org/abs/2606.17609) — 분야: cs.CL
+- Baha Rababah 외. *The Illusion of Equivalency: Statistical Characterization of Quantization Effects in LLMs*. [arXiv:2607.08734](https://arxiv.org/abs/2607.08734) — 분야: cs.AI
+- Qingyu Zhang 외. *ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation*. [arXiv:2607.13124](https://arxiv.org/abs/2607.13124) — 분야: cs.LG, cs.AI, cs.CL
+- Jiahui Ning 외. *ACE-Compression: An Ability-Centric Evaluation of Compressed Large Language Models*. [arXiv:2610.27913](https://arxiv.org/abs/2610.27913) — 분야: cs.AI, cs.CL
+
 ## [2026-11-24] 가중치만 보고 내다본 손상은 표의 어느 쪽인가 — 스펙트럼 예측식이 맞추는 순 하락과, 압축률이 이미 가져간 몫
 
 - **중심**: Mingxue Xu. *Predicting LLM Compression Degradation from Spectral Statistics*. [arXiv:2604.18085](https://arxiv.org/abs/2604.18085) — 분야: cs.LG

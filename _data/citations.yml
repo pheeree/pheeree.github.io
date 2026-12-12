@@ -1,6 +1,27 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-12-llm-kick-perplexity-blind-task-ruler-net:
+  title: "퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유"
+  central:
+    id: "2310.01382"
+    title: "Compressing LLMs: The Truth is Rarely Pure and Never Simple"
+    authors: "Ajay Jaiswal 외"
+    keywords: "cs.CL, cs.LG"
+    url: "https://arxiv.org/abs/2310.01382"
+  referenced:
+    - { id: "2306.05685", title: "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena", authors: "Lianmin Zheng 외", keywords: "cs.CL, cs.AI", url: "https://arxiv.org/abs/2306.05685" }
+    - { id: "2406.12624", title: "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges", authors: "Aman Singh Thakur 외", keywords: "cs.CL, cs.AI", url: "https://arxiv.org/abs/2406.12624" }
+    - { id: "2407.09141", title: "Accuracy is Not All You Need", authors: "Abhinav Dutta 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2407.09141" }
+    - { id: "2409.11233", title: "Evaluating the Impact of Compression Techniques on Task-Specific Performance of Large Language Models", authors: "Bishwash Khanal, Jeffery M. Capone", keywords: "cs.CL", url: "https://arxiv.org/abs/2409.11233" }
+    - { id: "2411.00640", title: "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations", authors: "Evan Miller", keywords: "stat.AP, cs.CL", url: "https://arxiv.org/abs/2411.00640" }
+    - { id: "2505.13963", title: "Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall", authors: "Qianli Wang 외", keywords: "cs.CL, cs.LG", url: "https://arxiv.org/abs/2505.13963" }
+    - { id: "2602.09130", title: "UniComp: A Unified Evaluation of Large Language Model Compression via Pruning, Quantization, and Distillation", authors: "Jonathan von Rad 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2602.09130" }
+    - { id: "2606.17609", title: "The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer", authors: "Rui Wen 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2606.17609" }
+    - { id: "2607.08734", title: "The Illusion of Equivalency: Statistical Characterization of Quantization Effects in LLMs", authors: "Baha Rababah 외", keywords: "cs.AI", url: "https://arxiv.org/abs/2607.08734" }
+    - { id: "2607.13124", title: "ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation", authors: "Qingyu Zhang 외", keywords: "cs.LG, cs.AI, cs.CL", url: "https://arxiv.org/abs/2607.13124" }
+    - { id: "2610.27913", title: "ACE-Compression: An Ability-Centric Evaluation of Compressed Large Language Models", authors: "Jiahui Ning 외", keywords: "cs.AI, cs.CL", url: "https://arxiv.org/abs/2610.27913" }
+
 2026-11-24-spectral-predictor-forecasts-net-not-flips:
   title: "가중치만 보고 내다본 손상은 표의 어느 쪽인가 — 스펙트럼 예측식이 맞추는 순 하락과, 압축률이 이미 가져간 몫"
   central:
