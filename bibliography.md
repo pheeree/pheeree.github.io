@@ -6,6 +6,18 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-13] 5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다
+
+- **중심**: Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations*. [arXiv:2411.00640](https://arxiv.org/abs/2411.00640) — 분야: stat.AP, cs.CL
+- Dallas Card 외. *With Little Power Comes Great Responsibility*. [arXiv:2010.06595](https://arxiv.org/abs/2010.06595) — 분야: cs.CL, cs.AI, cs.LG
+- Ajay Jaiswal 외. *Compressing LLMs: The Truth is Rarely Pure and Never Simple*. [arXiv:2310.01382](https://arxiv.org/abs/2310.01382) — 분야: cs.CL, cs.LG
+- Jiayi Yuan 외. *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference*. [arXiv:2506.09501](https://arxiv.org/abs/2506.09501) — 분야: cs.CL
+- Zexin Zhuang 외. *Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit*. [arXiv:2605.28873](https://arxiv.org/abs/2605.28873) — 분야: cs.LG
+- Anany Kotawala. *Resolution Diagnostics for Paired LLM Evaluation*. [arXiv:2605.30315](https://arxiv.org/abs/2605.30315) — 분야: cs.CL, cs.LG
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Gaoyuan Du 외. *Greedy Decoding Is Not Precision-Invariant: Cross-Precision Output Divergence in LLM Inference*. [arXiv:2609.26621](https://arxiv.org/abs/2609.26621) — 분야: cs.LG, cs.AI
+- Aditi Patodiya. *Choosing Quantized Code LLMs by File Size and Energy per Solved Task*. [arXiv:2611.17605](https://arxiv.org/abs/2611.17605) — 분야: cs.SE, cs.LG
+
 ## [2026-12-12] 퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유
 
 - **중심**: Ajay Jaiswal 외. *Compressing LLMs: The Truth is Rarely Pure and Never Simple*. [arXiv:2310.01382](https://arxiv.org/abs/2310.01382) — 분야: cs.CL, cs.LG

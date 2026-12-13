@@ -1663,3 +1663,16 @@
     정확 일치 생성과 선택의 낙차가 질문 1의 국소·전역 갈림과 같은 축인지.
   switch_notice: false
   branch: null
+- date: 2026-12-13
+  slug: error-bars-matching-threshold-power
+  source: 2411.00640
+  path: a
+  focus_q: Q9
+  nth: 59
+  purpose: >
+    12-12 글의 다음 후보 1순위(Adding Error Bars, 미러 도착·source 미사용)를 (a)로 픽. 11-22 flips 글이 곁가지로 이미 쓴
+    쌍체 표준오차≈√(b+c)/n·군집 표준오차는 출발점으로만 두고, 오늘은 그 글이 안 건드린 검정력·최소검출효과·재표본 K·온도 절로 민다.
+    목적: Q9 질문 4 — LLM-KICK의 5% matching 판정에 오차 막대와 검정력을 달면, 실패 판정의 단단함과 통과 판정의 무름(12-12 비대칭)이
+    flips(b+c)·문항 수 n·실행 횟수 K로 어떻게 정량화되는가. 통과를 주장하려면 비열등성 구간이 필요하고, 그 폭을 정하는 것이 갈린 문항의 총량이다.
+  switch_notice: false
+  branch: null

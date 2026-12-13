@@ -1,6 +1,24 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-13-error-bars-matching-threshold-power:
+  title: "5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다"
+  central:
+    id: "2411.00640"
+    title: "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations"
+    authors: "Evan Miller"
+    keywords: "stat.AP, cs.CL"
+    url: "https://arxiv.org/abs/2411.00640"
+  referenced:
+    - { id: "2010.06595", title: "With Little Power Comes Great Responsibility", authors: "Dallas Card 외", keywords: "cs.CL, cs.AI, cs.LG", url: "https://arxiv.org/abs/2010.06595" }
+    - { id: "2310.01382", title: "Compressing LLMs: The Truth is Rarely Pure and Never Simple", authors: "Ajay Jaiswal 외", keywords: "cs.CL, cs.LG", url: "https://arxiv.org/abs/2310.01382" }
+    - { id: "2506.09501", title: "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference", authors: "Jiayi Yuan 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2506.09501" }
+    - { id: "2605.28873", title: "Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit", authors: "Zexin Zhuang 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2605.28873" }
+    - { id: "2605.30315", title: "Resolution Diagnostics for Paired LLM Evaluation", authors: "Anany Kotawala", keywords: "cs.CL, cs.LG", url: "https://arxiv.org/abs/2605.30315" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2609.26621", title: "Greedy Decoding Is Not Precision-Invariant: Cross-Precision Output Divergence in LLM Inference", authors: "Gaoyuan Du 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2609.26621" }
+    - { id: "2611.17605", title: "Choosing Quantized Code LLMs by File Size and Energy per Solved Task", authors: "Aditi Patodiya", keywords: "cs.SE, cs.LG", url: "https://arxiv.org/abs/2611.17605" }
+
 2026-12-12-llm-kick-perplexity-blind-task-ruler-net:
   title: "퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유"
   central:

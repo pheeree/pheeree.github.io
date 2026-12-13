@@ -17864,5 +17864,92 @@
    "cs.CL",
    "cs.AI"
   ]
+ },
+ "2611.17605": {
+  "title": "Choosing Quantized Code LLMs by File Size and Energy per Solved Task",
+  "authors": [
+   "Aditi Patodiya"
+  ],
+  "published": "2026-11-13",
+  "categories": [
+   "cs.SE",
+   "cs.LG"
+  ]
+ },
+ "2605.30315": {
+  "title": "Resolution Diagnostics for Paired LLM Evaluation",
+  "authors": [
+   "Anany Kotawala"
+  ],
+  "published": "2026-05-28",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ]
+ },
+ "2605.28873": {
+  "title": "Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit",
+  "authors": [
+   "Zexin Zhuang",
+   "Yanhang Li",
+   "Zhichao Fan"
+  ],
+  "published": "2026-05-25",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2506.09501": {
+  "title": "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference",
+  "authors": [
+   "Jiayi Yuan",
+   "Hao Li",
+   "Xinheng Ding",
+   "Wenya Xie",
+   "Yu-Jhe Li",
+   "Wentian Zhao",
+   "Kun Wan",
+   "Jing Shi",
+   "Xia Hu",
+   "Zirui Liu"
+  ],
+  "published": "2025-06-11",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2010.06595": {
+  "title": "With Little Power Comes Great Responsibility",
+  "authors": [
+   "Dallas Card",
+   "Peter Henderson",
+   "Urvashi Khandelwal",
+   "Robin Jia",
+   "Kyle Mahowald",
+   "Dan Jurafsky"
+  ],
+  "published": "2020-10-13",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ]
+ },
+ "2609.26621": {
+  "title": "Greedy Decoding Is Not Precision-Invariant: Cross-Precision Output Divergence in LLM Inference",
+  "authors": [
+   "Gaoyuan Du",
+   "Anam Nawaz Khan",
+   "Rex Zhou",
+   "Xiaoyang Liu",
+   "Deepayan Chakrabarti",
+   "Fnu Suya",
+   "Xueping Li"
+  ],
+  "published": "2026-09-22",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
  }
 }

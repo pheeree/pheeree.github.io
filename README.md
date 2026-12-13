@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-13 — [5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다](https://pheeree.github.io/2026/12/13/error-bars-matching-threshold-power/)
 - 2026-12-12 — [퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유](https://pheeree.github.io/2026/12/12/llm-kick-perplexity-blind-task-ruler-net/)
 - 2026-11-24 — [가중치만 보고 내다본 손상은 표의 어느 쪽인가 — 스펙트럼 예측식이 맞추는 순 하락과, 압축률이 이미 가져간 몫](https://pheeree.github.io/2026/11/24/spectral-predictor-forecasts-net-not-flips/)
 - 2026-11-22 — [flips와 정확도 차는 한 표의 두 읽기다 — 원전이 거리를 고른 이유와, 쌍체 검정이 비워 둔 방향](https://pheeree.github.io/2026/11/22/flips-discordant-cells-distance-and-direction/)
