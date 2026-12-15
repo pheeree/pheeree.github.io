@@ -1676,3 +1676,16 @@
     flips(b+c)·문항 수 n·실행 횟수 K로 어떻게 정량화되는가. 통과를 주장하려면 비열등성 구간이 필요하고, 그 폭을 정하는 것이 갈린 문항의 총량이다.
   switch_notice: false
   branch: null
+- date: 2026-12-15
+  slug: resolution-ratio-paired-shortcut-compression
+  source: 2605.30315
+  path: a
+  focus_q: Q9
+  nth: 60
+  purpose: >
+    12-13 글 다음 후보 셋째(벤치마크 해상도비, Kotawala)가 미러 도착·미사용이라 (a)로 픽(첫째 2608.15046·둘째 2605.28873은 미도착).
+    (b) 0건. 12-14자 글은 결번. 목적: Q9 질문 4 — 눈금의 해상도. 해상도비 q=N/N*가 리더보드에서 |δ|≈5% 근방을 해상 경계로 보고하는데,
+    이는 LLM-KICK matching 문턱과 같은 크기다. 압축본-원본 쌍은 상관 ρ가 높아 쌍체 이득 1/(1−ρ)가 크니, 비쌍체 지름길이 N*를 절반으로
+    틀리는 실수가 압축 판정에서 어떤 방향으로 판정을 비트는지, 그리고 '통과'를 말하려면 어떤 크기의 벤치마크가 필요한지 q로 다시 센다.
+  switch_notice: false
+  branch: null

@@ -1,6 +1,22 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-15-resolution-ratio-paired-shortcut-compression:
+  title: "해상도비 q가 하는 말과 하지 않는 말 — 5% 문턱 근처의 압축 판정을 벤치마크가 가려낼 수 있는가"
+  central:
+    id: "2605.30315"
+    title: "Resolution Diagnostics for Paired LLM Evaluation"
+    authors: "Anany Kotawala"
+    keywords: "cs.CL, cs.LG"
+    url: "https://arxiv.org/abs/2605.30315"
+  referenced:
+    - { id: "2210.16156", title: "Reliability of CKA as a Similarity Measure in Deep Learning", authors: "MohammadReza Davari 외", keywords: "cs.LG, cs.AI, cs.CV", url: "https://arxiv.org/abs/2210.16156" }
+    - { id: "2406.10229", title: "Quantifying Variance in Evaluation Benchmarks", authors: "Lovish Madaan 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2406.10229" }
+    - { id: "2602.10144", title: "When LLMs get significantly worse: A statistical approach to detect model degradations", authors: "Jonas Kübler 외", keywords: "stat.ML, cs.AI, cs.LG", url: "https://arxiv.org/abs/2602.10144" }
+    - { id: "2605.28873", title: "Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit", authors: "Zexin Zhuang 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2605.28873" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2609.32211", title: "Rank Confidence Sequences:Anytime-valid Leaderboards", authors: "Hamed Khosravi, Xiaoming Huo", keywords: "stat.ME, cs.AI", url: "https://arxiv.org/abs/2609.32211" }
+
 2026-12-13-error-bars-matching-threshold-power:
   title: "5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다"
   central:

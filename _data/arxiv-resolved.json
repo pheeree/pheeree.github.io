@@ -17951,5 +17951,53 @@
    "cs.LG",
    "cs.AI"
   ]
+ },
+ "2609.32211": {
+  "title": "Rank Confidence Sequences:Anytime-valid Leaderboards",
+  "authors": [
+   "Hamed Khosravi",
+   "Xiaoming Huo"
+  ],
+  "published": "2026-09-26",
+  "categories": [
+   "stat.ME",
+   "cs.AI"
+  ]
+ },
+ "2406.10229": {
+  "title": "Quantifying Variance in Evaluation Benchmarks",
+  "authors": [
+   "Lovish Madaan",
+   "Aaditya K. Singh",
+   "Rylan Schaeffer",
+   "Andrew Poulton",
+   "Sanmi Koyejo",
+   "Pontus Stenetorp",
+   "Sharan Narang",
+   "Dieuwke Hupkes"
+  ],
+  "published": "2024-06-14",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2602.10144": {
+  "title": "When LLMs get significantly worse: A statistical approach to detect model degradations",
+  "authors": [
+   "Jonas Kübler",
+   "Kailash Budhathoki",
+   "Matthäus Kleindessner",
+   "Xiong Zhou",
+   "Junming Yin",
+   "Ashish Khetan",
+   "George Karypis"
+  ],
+  "published": "2026-02-09",
+  "categories": [
+   "stat.ML",
+   "cs.AI",
+   "cs.LG"
+  ]
  }
 }

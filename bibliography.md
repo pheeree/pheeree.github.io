@@ -6,6 +6,16 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-15] 해상도비 q가 하는 말과 하지 않는 말 — 5% 문턱 근처의 압축 판정을 벤치마크가 가려낼 수 있는가
+
+- **중심**: Anany Kotawala. *Resolution Diagnostics for Paired LLM Evaluation*. [arXiv:2605.30315](https://arxiv.org/abs/2605.30315) — 분야: cs.CL, cs.LG
+- MohammadReza Davari 외. *Reliability of CKA as a Similarity Measure in Deep Learning*. [arXiv:2210.16156](https://arxiv.org/abs/2210.16156) — 분야: cs.LG, cs.AI, cs.CV
+- Lovish Madaan 외. *Quantifying Variance in Evaluation Benchmarks*. [arXiv:2406.10229](https://arxiv.org/abs/2406.10229) — 분야: cs.LG, cs.AI
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Zexin Zhuang 외. *Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit*. [arXiv:2605.28873](https://arxiv.org/abs/2605.28873) — 분야: cs.LG
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Hamed Khosravi, Xiaoming Huo. *Rank Confidence Sequences:Anytime-valid Leaderboards*. [arXiv:2609.32211](https://arxiv.org/abs/2609.32211) — 분야: stat.ME, cs.AI
+
 ## [2026-12-13] 5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다
 
 - **중심**: Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations*. [arXiv:2411.00640](https://arxiv.org/abs/2411.00640) — 분야: stat.AP, cs.CL
