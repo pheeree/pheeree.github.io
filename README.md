@@ -13,7 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
-- 2026-12-16 — [선택은 하는데 답은 못 할 때 — 가지치기가 지운 것과 밀어낸 것, 그리고 둘을 가르는 눈금의 바닥](https://pheeree.github.io/2026/12/16/benchmark-illusion-demotion-not-erasure/)
+- 2026-12-16 — [선택은 하는데 답은 못 할 때 — 첫 토큰 순위·회수율·예시 하나로 강등과 소실을 가르기](https://pheeree.github.io/2026/12/16/benchmark-illusion-demotion-not-erasure/)
 - 2026-12-15 — [해상도비 q가 하는 말과 하지 않는 말 — 5% 문턱 근처의 압축 판정을 벤치마크가 가려낼 수 있는가](https://pheeree.github.io/2026/12/15/resolution-ratio-paired-shortcut-compression/)
 - 2026-12-13 — [5% 문턱에 오차 막대를 달면 — 통과를 말하려면 비열등성 구간이 필요하고, 그 폭은 갈린 문항이 정한다](https://pheeree.github.io/2026/12/13/error-bars-matching-threshold-power/)
 - 2026-12-12 — [퍼플렉시티를 내려놓은 뒤에도 눈금은 순 변화를 잰다 — LLM-KICK의 5% 문턱이 실패 판정엔 단단하고 통과 판정엔 무른 이유](https://pheeree.github.io/2026/12/12/llm-kick-perplexity-blind-task-ruler-net/)
