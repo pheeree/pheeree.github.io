@@ -6,6 +6,21 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-16] 선택은 하는데 답은 못 할 때 — 가지치기가 지운 것과 밀어낸 것, 그리고 둘을 가르는 눈금의 바닥
+
+- **중심**: Rui Wen 외. *The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer*. [arXiv:2606.17609](https://arxiv.org/abs/2606.17609) — 분야: cs.CL
+- Peter West 외. *The Generative AI Paradox: "What It Can Create, It May Not Understand"*. [arXiv:2311.00059](https://arxiv.org/abs/2311.00059) — 분야: cs.AI, cs.CL, cs.CV, cs.LG
+- Nishant Balepur 외. *Artifacts or Abduction: How Do LLMs Answer Multiple-Choice Questions Without the Question?*. [arXiv:2402.12483](https://arxiv.org/abs/2402.12483) — 분야: cs.CL
+- Chenyang Lyu 외. *Beyond Probabilities: Unveiling the Misalignment in Evaluating Large Language Models*. [arXiv:2402.13887](https://arxiv.org/abs/2402.13887) — 분야: cs.CL
+- Xinyuan Song 외. *Demystifying the Roles of LLM Layers in Retrieval, Knowledge, and Reasoning*. [arXiv:2510.02091](https://arxiv.org/abs/2510.02091) — 분야: cs.AI
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Zexin Zhuang 외. *Pre-Registering the Detectable Effect: A Paired-MDE Budget for 4-bit Quantization Benchmarks, with a Pilot Audit*. [arXiv:2605.28873](https://arxiv.org/abs/2605.28873) — 분야: cs.LG
+- Yujia Tong 외. *Does Compression Preserve Uncertainty? A Unified Benchmark for Quantized and Sparse LLMs via Conformal Prediction*. [arXiv:2606.01850](https://arxiv.org/abs/2606.01850) — 분야: cs.AI
+- Qingyu Zhang 외. *ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation*. [arXiv:2607.13124](https://arxiv.org/abs/2607.13124) — 분야: cs.LG, cs.AI, cs.CL
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Ramneek Agnihotri 외. *Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization*. [arXiv:2611.27424](https://arxiv.org/abs/2611.27424) — 분야: cs.AI
+- Stylianos Psychias 외. *LLM Evaluation Discrepancies and How to Prevent Them*. [arXiv:2612.11906](https://arxiv.org/abs/2612.11906) — 분야: cs.SE, cs.AI
+
 ## [2026-12-15] 해상도비 q가 하는 말과 하지 않는 말 — 5% 문턱 근처의 압축 판정을 벤치마크가 가려낼 수 있는가
 
 - **중심**: Anany Kotawala. *Resolution Diagnostics for Paired LLM Evaluation*. [arXiv:2605.30315](https://arxiv.org/abs/2605.30315) — 분야: cs.CL, cs.LG

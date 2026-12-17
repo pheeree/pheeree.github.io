@@ -17999,5 +17999,96 @@
    "cs.AI",
    "cs.LG"
   ]
+ },
+ "2611.27424": {
+  "title": "Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization",
+  "authors": [
+   "Ramneek Agnihotri",
+   "Yingte Xu",
+   "Hans Vath"
+  ],
+  "published": "2026-11-20",
+  "categories": [
+   "cs.AI"
+  ]
+ },
+ "2510.02091": {
+  "title": "Demystifying the Roles of LLM Layers in Retrieval, Knowledge, and Reasoning",
+  "authors": [
+   "Xinyuan Song",
+   "Keyu Wang",
+   "PengXiang Li",
+   "Lu Yin",
+   "Shiwei Liu"
+  ],
+  "published": "2025-10-02",
+  "categories": [
+   "cs.AI"
+  ]
+ },
+ "2612.11906": {
+  "title": "LLM Evaluation Discrepancies and How to Prevent Them",
+  "authors": [
+   "Stylianos Psychias",
+   "Hanna Hubarava",
+   "Juri Opitz",
+   "Pius von Däniken",
+   "Andrianos Michail"
+  ],
+  "published": "2026-12-07",
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ]
+ },
+ "2402.13887": {
+  "title": "Beyond Probabilities: Unveiling the Misalignment in Evaluating Large Language Models",
+  "authors": [
+   "Chenyang Lyu",
+   "Minghao Wu",
+   "Alham Fikri Aji"
+  ],
+  "published": "2024-02-21",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2311.00059": {
+  "title": "The Generative AI Paradox: \"What It Can Create, It May Not Understand\"",
+  "authors": [
+   "Peter West",
+   "Ximing Lu",
+   "Nouha Dziri",
+   "Faeze Brahman",
+   "Linjie Li",
+   "Jena D. Hwang",
+   "Liwei Jiang",
+   "Jillian Fisher",
+   "Abhilasha Ravichander",
+   "Khyathi Chandu",
+   "Benjamin Newman",
+   "Pang Wei Koh",
+   "Allyson Ettinger",
+   "Yejin Choi"
+  ],
+  "published": "2023-10-31",
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.CV",
+   "cs.LG"
+  ]
+ },
+ "2402.12483": {
+  "title": "Artifacts or Abduction: How Do LLMs Answer Multiple-Choice Questions Without the Question?",
+  "authors": [
+   "Nishant Balepur",
+   "Abhilasha Ravichander",
+   "Rachel Rudinger"
+  ],
+  "published": "2024-02-19",
+  "categories": [
+   "cs.CL"
+  ]
  }
 }
