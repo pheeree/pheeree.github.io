@@ -1,0 +1,119 @@
+---
+layout: page
+title: 개념 지도 (Concepts)
+permalink: /concepts/
+---
+
+이 블로그가 되풀이해 쓰는 개념들을 줄기별로 모았어요. 글마다 용어를 다시 설명하다 보니 같은 말이 조금씩 다르게 적히는 일이 생겼고, 그래서 정의는 여기 한 곳에 두기로 했습니다.
+
+읽는 법은 두 가지예요. 글을 읽다 모르는 말을 만나면 여기로 와서 그 줄기를 통째로 보면 주변 개념까지 함께 잡힙니다. 아니면 먼저 한 줄기를 읽고 그 줄기의 글들로 들어가도 되고요. 각 항목 끝의 날짜는 그 말이 처음 쓰인 글이에요.
+
+여기 없는 용어는 그 글에서만 쓰인 말이라 해당 글의 각주에 있습니다. 이 페이지는 **되풀이되는 것만** 담아요 — 사전이 아니라 지도라서요.
+
+---
+
+## 압축과 증류
+
+큰 모델을 작게 만드는 길은 크게 둘이에요. 가중치를 직접 줄이거나(양자화·가지치기), 작은 모델에게 큰 모델을 흉내 내게 하거나(증류). 이 줄기의 질문은 **줄이고 나서 무엇이 남고 무엇이 사라지는가**입니다.
+
+**지식 증류 (knowledge distillation, KD)** — 큰 교사 모델의 출력(보통 소프트맥스 확률)을 작은 학생 모델이 따라 하도록 학습시키는 압축 방법이에요. 표준형은 교사와 학생 분포 사이의 KL을 줄입니다. [10-19](https://pheeree.github.io/2026/10/19/logit-distance-representational-similarity-distillation/)
+
+**온폴리시 증류 (on-policy distillation, OPD)** — 학생이 교사를 따라 배우되, 교사가 쓴 문장이 아니라 **학생이 스스로 생성한 문장 위에서** 토큰마다 교사의 다음 토큰 분포를 받아 그 차이를 줄이는 방식이에요. 교사 문장만 보고 배운 모델이 정작 추론할 때는 자기 문장을 조건으로 이어가며 오차를 쌓는 문제(→ 노출 편향)의 답으로 나왔습니다. 계보는 Hinton 2015의 지식 증류에서 Kim & Rush 2016의 시퀀스 수준 확장을 거쳐, MiniLLM(Gu 외 2024)이 reverse KL을 정책 경사로 최적화하는 형태를 세우고 GKD(Agarwal 외 2024)가 온·오프폴리시 혼합 비율과 발산 선택을 일반화한 데로 이어져요. [09-12](https://pheeree.github.io/2026/09/12/opd-data-overfed-algorithm-starved/)
+
+**KL 발산과 그 방향 (KL divergence, forward/reverse)** — 두 확률분포의 차이를 재는 값인데 **방향에 따라 성질이 달라져요**. 교사 분포를 기준으로 학생을 재는 forward KL은 교사가 확률을 준 모든 곳을 학생이 덮게 만들어 분포가 넓게 퍼집니다(mass-covering). 학생 분포를 기준으로 재는 reverse KL은 반대로, 학생이 교사가 지지하지 않는 곳에 확률을 두는 것은 강하게 벌하되 교사가 지지하는 봉우리 하나에 몰아 주는 것은 벌하지 않아 분포가 한 봉우리로 좁아져요(mode-seeking). 온폴리시 증류가 reverse KL을 쓰는 건 학생이 교사의 지지 바깥으로 새는 것을 막기 위해서인데, 그 대가로 다양성을 잃을 수 있다는 게 이 방향의 알려진 긴장입니다. 압축 손실을 잴 때는 원본의 다음 토큰 분포를 기준 $$p$$, 압축본을 $$q$$로 두고 위치마다 계산해 평균해요. [09-14](https://pheeree.github.io/2026/09/14/esr-cascading-alignment-submode-commitment/)
+
+**훈련 후 양자화 (post-training quantization, PTQ)** — 이미 훈련이 끝난 모델의 가중치를 낮은 비트폭 정수로 바꾸는 압축이에요. 재훈련이 필요한 QAT(양자화 인지 훈련)와 대비됩니다. GPTQ는 층별 재구성 오차를 최소화하며 가중치를 차례로 반올림하는 계열, AWQ는 활성값 크기를 기준으로 중요한 채널을 덜 손상시키는 계열이고요. EORA 같은 저랭크 보정은 양자화로 생긴 오차를 작은 랭크의 보정 행렬로 흡수하려는 시도예요. [09-11](https://pheeree.github.io/2026/09/11/quantization-two-failure-modes-phase-transition-debate/)
+
+**N:M 희소 (N:M sparsity)** — 연속한 M개 가중치마다 정확히 N개만 남기는 구조적 가지치기예요. 2:4는 네 개 중 두 개를 남깁니다. 하드웨어 가속을 받기 쉬운 대신 어떤 가중치를 지울지 고를 자유가 적어요. [10-17](https://pheeree.github.io/2026/10/17/dass-glu-dependency-aware-sparsity/)
+
+**보정 데이터 (calibration set)** — 압축 결정에 쓰려고 모델에 흘려 보는 소량의 표본이에요. 레이블이 필요 없습니다. [11-07](https://pheeree.github.io/2026/11/07/slicegpt-low-variance-directions-gauge/)
+
+**격차 회복률 (gap recovery rate)** — 증류로 얼마나 얻었는지를 절대 점수로 재면 교사가 강할수록 커 보이므로, 교사와 학생 사이에 원래 있던 점수 차이를 분모로 두고 그중 얼마가 실제로 닫혔는지를 비율로 재요. 같은 2점 상승이라도 격차가 4점이던 쌍과 40점이던 쌍에서 뜻이 전혀 다르기 때문입니다. [09-16](https://pheeree.github.io/2026/09/16/opd-thinking-pattern-consistency-new-knowledge/)
+
+**샤프닝 (sharpening)** — 확률 분포를 이미 확률이 높은 쪽으로 더 몰아 날카롭게 만드는 일이에요. 새로운 답을 찾기보다 기존 선호를 굳힙니다. [11-19](https://pheeree.github.io/2026/11/19/unsupervised-rlvr-collapse-step-prior-gauge/)
+
+---
+
+## 학습과 감독
+
+무엇을 신호로 주어 모델을 움직이는가. 정답을 그대로 보여 주는 쪽부터, 맞았는지만 알려 주는 쪽, 학습 때만 쓸 수 있는 정보를 끼워 넣는 쪽까지 스펙트럼이 있어요. 이 줄기의 질문은 **그 신호가 실제로 무엇을 가르치는가**입니다.
+
+**지도 미세조정 (supervised fine-tuning, SFT)** — 사전학습된 모델을 입력-정답 쌍으로 더 학습시켜 정답을 그대로 생성하게 하는 방식이에요. [11-12](https://pheeree.github.io/2026/11/12/critique-guided-distillation-what-transfers/)
+
+**교사 강제 (teacher forcing)** — 다음 토큰을 예측시킬 때 모델이 앞서 낸 토큰 대신 정답(또는 참조 모델의) 앞 토큰을 입력으로 넣어 주는 방식이에요. 앞의 오차가 다음 입력으로 넘어가지 않으니, 스텝 하나의 예측 능력을 되먹임과 떼어 잴 수 있습니다. [10-09](https://pheeree.github.io/2026/10/09/pruning-representation-hierarchy-scorer-vs-generator/)
+
+**노출 편향 (exposure bias)** — 자기회귀 모델을 정답 문장으로만 훈련하면, 정작 추론 시점에는 자기가 만든 (틀릴 수도 있는) 앞부분을 보고 다음을 이어야 해요. 훈련 때 본 적 없는 입력을 마주하는 셈이라 한 번 어긋나면 되돌아오기 어렵고 오차가 뒤로 갈수록 쌓입니다. 2015년의 scheduled sampling은 훈련 도중 정답 자리에 모델 자신의 출력을 조금씩 섞는 처방이었고, 온폴리시 증류는 아예 학생 출력 위에서만 가르치는 극단으로 같은 문제를 풀어요. [09-15](https://pheeree.github.io/2026/09/15/lgr-supervision-fidelity-decay-lookahead-reward/)
+
+**검증 가능한 보상 강화학습 (RLVR)** — 사람이 매긴 선호나 학습된 보상 모델 대신, 정답을 기계적으로 검증할 수 있는 과제에서 맞았는지 틀렸는지만으로 보상을 주는 강화학습이에요. 수학 문제의 최종 답이나 코드의 테스트 통과 여부가 전형적인 신호입니다. 보상이 정확하다는 게 장점이고, 한 궤적에 하나씩만 나온다는 게 부담이에요 — 수백 수천 토큰을 쓴 풀이 하나에 숫자 하나가 돌아오니 그 숫자를 중간의 어느 선택에 얼마씩 나눠 줄지가 곧바로 문제가 됩니다. [09-12](https://pheeree.github.io/2026/09/12/opd-data-overfed-algorithm-starved/)
+
+**어드밴티지 (advantage)** — 강화학습에서 지금 고른 행동이 그 상태의 평균적 가치보다 얼마나 나은지를 재는 양이에요. 증류에서는 교사 로그확률과 학생 로그확률의 차가 그 자리를 대신하는데, 값이 크면 교사가 그 토큰을 학생보다 훨씬 선호한다는 뜻이라 갱신 방향이 강해집니다. [09-17](https://pheeree.github.io/2026/09/17/opd-position-bias-trust-region-projection/)
+
+**특권 정보 (privileged information, PI)** — 학습 때만 주어지고 시험 때는 주어지지 않는 정보예요. 정답이나 풀이가 그런 것이고요. Vapnik·Vashist의 LUPI(learning using privileged information)에서 온 말입니다. [11-12](https://pheeree.github.io/2026/11/12/critique-guided-distillation-what-transfers/)
+
+**라벨 스무딩 (label smoothing)** — 원-핫 정답에 작은 확률을 덜어 전체 어휘에 고르게 나눠 주는 정규화예요. 모델이 지나치게 확신하는 것을 막습니다. [10-14](https://pheeree.github.io/2026/10/14/putri-structured-pruning-perplexity-vs-chance/)
+
+---
+
+## 측정과 눈금
+
+같은 모델도 어떻게 재느냐에 따라 다르게 보여요. 이 줄기의 질문은 **지표가 무엇을 비추고 무엇을 못 비추는가**, 그리고 **눈금 자체가 어떻게 낡는가**입니다.
+
+**퍼플렉시티 (perplexity, PPL)** — 모델이 실제 다음 토큰에 매긴 확률의 기하평균 역수예요(평균 음의 로그우도의 지수와 같습니다). 낮을수록 텍스트를 덜 놀라워한다는 뜻이고, 어휘에서 균등하게 찍으면 어휘 크기와 같은 값이 나와요. 토큰 단위 예측의 평균이라 **과제 수준의 판단을 직접 재지는 않습니다** — 이 간극이 압축 평가에서 되풀이 문제가 돼요. [10-14](https://pheeree.github.io/2026/10/14/putri-structured-pruning-perplexity-vs-chance/)
+
+**pass@k** — 한 문항에 k개 샘플을 뽑았을 때 적어도 하나가 정답일 확률이에요. pass@1은 단일 샘플(또는 탐욕 출력)의 정답률이고, pass@k와 pass@1의 차이는 **정답이 분포 안에 있되 맨 위에 오지 않는 정도**를 보여 줍니다. [10-16](https://pheeree.github.io/2026/10/16/opd-survey-off-metric-loss-local-global/)
+
+**로그우도 채점 (log-likelihood scoring)** — 객관식 문항에서 모델이 답을 직접 쓰게 하지 않고, 보기마다 그 보기 토큰의 로그 확률을 계산해 가장 큰 보기를 모델의 답으로 삼는 평가 방식이에요. 분포 전체 중 후보 몇 개의 **상대 순서만** 봅니다. 그래서 생성으로는 못 맞히는 문항도 선택형으로는 맞히는 일이 생겨요. [10-09](https://pheeree.github.io/2026/10/09/pruning-representation-hierarchy-scorer-vs-generator/)
+
+**matching** — 압축본의 과제 성능 하락이 원본 대비 허용치(흔히 5%) 이내면 "맞췄다"로 세는 판정 단위예요. 허용치를 어디에 두느냐가 결론을 가릅니다. [12-12](https://pheeree.github.io/2026/12/12/llm-kick-perplexity-blind-task-ruler-net/)
+
+**RULER** — 긴 문맥 모델의 실제 사용 가능 길이를 재는 합성 벤치마크예요. 바늘 찾기(NIAH)의 여러 변형, 변수 추적, 단어 빈도 추출, 질의응답 등 13개 과제로 이뤄집니다. [10-31](https://pheeree.github.io/2026/10/31/sparse-delta-memory-state-scaling/)
+
+**코언의 카파 ($$\kappa$$)** — 두 판정자가 같은 대상에 매긴 라벨이 얼마나 일치하는지를, **우연히 맞을 확률을 빼고** 재는 값이에요. 1이면 완전 일치, 0이면 우연과 다를 바 없는 수준입니다. 0.77이면 실무에서 쓸 만한 일치로 보고 0.056이면 사실상 무작위인데, 같은 기준표를 쓰면서 판정 모델만 바꿨을 때 이 폭으로 떨어졌다면 일치를 만든 것이 기준표가 아니라 그 모델이었다는 뜻이 돼요. [09-17](https://pheeree.github.io/2026/09/17/opd-position-bias-trust-region-projection/)
+
+**스피어만 순위 상관 (Spearman)** — 두 지표가 매기는 순위가 얼마나 같은지 보는 상관계수로, 값의 크기는 쓰지 않고 순서만 써요. +1이면 순위가 같고 0이면 무관, −1이면 정반대입니다. 비교 대상이 넷뿐이면 가능한 값이 몇 개 안 되어 우연히 큰 값이 나오기 쉬워요. [10-01](https://pheeree.github.io/2026/10/01/sae-benchmark-reliability-audit-decoder-permutation/)
+
+**켄달 타우 ($$\tau$$)** — 두 순위에서 모든 쌍을 보고, 같은 방향으로 놓인 쌍과 반대로 놓인 쌍의 차를 전체 쌍 수로 나눈 값이에요. 동점이 있으면 보정판 $$\tau_b$$를 씁니다. [11-08](https://pheeree.github.io/2026/11/08/dipsvd-calibration-perplexity-gauge/)
+
+**변동계수 (coefficient of variation, CV)** — 표준편차를 평균으로 나눈 값이라 점수의 크기가 다른 지표끼리 흔들림을 견줄 수 있어요. 다만 **평균이 0에 가까우면 작은 흔들림도 큰 비율이 되므로**, 점수 자체가 0 근처인 구간에서 변동계수가 뛰는 데는 그 사정이 섞여 있습니다. [10-01](https://pheeree.github.io/2026/10/01/sae-benchmark-reliability-audit-decoder-permutation/)
+
+**분포 밖 (out-of-distribution, OOD)** — 학습 데이터와 다른 분포에서 온 평가 데이터예요. [10-21](https://pheeree.github.io/2026/10/21/strong-teacher-not-needed-distillation-pretraining/)
+
+---
+
+## 표상과 해석
+
+모델 안에서 무엇이 어떻게 적혀 있는가. 활성화 벡터를 뜯어 부품으로 나누려는 시도와, 두 모델의 내부가 같은지 재려는 시도가 이 줄기에 있어요. 질문은 **그 부품이 진짜 단위인가**입니다.
+
+**희소 오토인코더 (sparse autoencoder, SAE)** — 신경망 내부의 활성화 벡터를 원래 차원보다 훨씬 넓은 사전으로 펼친 뒤 다시 원래 차원으로 되돌리도록 학습시키되, 펼친 단계에서 소수의 축만 켜지도록 강제하는 구조예요. 인코더가 펼치고 디코더가 되돌리며, 각 특징의 정체성은 **디코더 쪽 열벡터의 방향**이 나릅니다. 이 분업을 붙들고 있어야 결과를 읽을 수 있어요 — 인코더는 어느 특징이 켜질지를, 디코더는 켜진 특징이 무슨 방향인지를 정하니까요. [09-24](https://pheeree.github.io/2026/09/24/sae-unstable-features-reproducible-subspaces/)
+
+**$$L_0$$와 사전 크기 $$D$$** — $$L_0$$는 활성값 벡터에서 0이 아닌 원소의 개수로, 토큰 하나를 설명하는 데 부품 몇 개를 썼는지를 세요. 미분이 안 되므로 학습에서는 통상 $$L_1$$ 페널티로 대리하거나 TopK처럼 상위 $$k$$개만 남기는 하드 제약으로 겁니다. 사전 크기 $$D$$는 고를 수 있는 부품의 총수고요. 둘은 서로를 밀어내요 — 부품을 적게 쓰려면 부품 종류가 많아야 하고, 종류가 많아지면 어느 것을 썼는지 적는 비용이 오릅니다. [09-28](https://pheeree.github.io/2026/09/28/mdl-sae-description-length-independent-additivity/)
+
+**설명분산 (explained variance, EV)** — SAE가 복원한 벡터가 원래 활성화 벡터의 변동을 얼마나 되살리는지를 0과 1 사이로 잰 값이에요. 1이면 완벽 복원, 0이면 평균만큼도 못 맞힌 것입니다. "사전이 정보를 잃지 않았는가"의 최소 요건으로 쓰이는데, **잘 복원한다고 그 부품들이 의미 있는 단위라는 보장은 없다**는 점이 이 분야의 상시 긴장이에요. [09-24](https://pheeree.github.io/2026/09/24/sae-unstable-features-reproducible-subspaces/)
+
+**자동 해석 (automatic interpretability)** — 특징이 강하게 켜진 예문들을 언어모델에게 보여 주고 "이 특징은 무엇에 반응하는가"를 한 문장으로 적게 한 뒤, 그 설명만 가지고 다른 예문에서 이 특징이 켜질지 맞히게 해 정확도를 점수로 매기는 파이프라인이에요. 사람 손을 덜어 주는 대신, **규칙성만 있으면 그럴듯한 설명이 붙는다**는 취약점이 이 방식의 상수입니다. [09-24](https://pheeree.github.io/2026/09/24/sae-unstable-features-reproducible-subspaces/)
+
+**RAVEL 인과 편집** — 개체의 속성 하나만 바꾸고 나머지는 그대로 두는 개입이 성공하는지를 재는 벤치마크예요. 어떤 도시의 "나라" 속성만 바꾸고 "언어" 속성은 유지되게 개입할 수 있는가 하는 식이고요. SAE 특징이 진짜 인과 단위라면 특징 하나를 건드려 속성 하나만 움직일 수 있어야 하므로, 해석가능성 주장에 가장 가까운 시험대예요. [09-29](https://pheeree.github.io/2026/09/29/sae-sanity-checks-random-baseline/)
+
+**엔트로피와 설명 길이** — 어떤 값이 분포 $$p$$를 따라 나타날 때, 그 값을 평균적으로 가장 짧게 적는 부호의 길이가 엔트로피 $$H(p) = -\sum_z p(z) \log_2 p(z)$$예요. 자주 나오는 값에 짧은 부호를, 드문 값에 긴 부호를 주면 도달하는 하한이라는 뜻입니다. 그래서 "설명 길이"를 실제로 계산할 때는 특징마다 얼마나 자주 어떤 값으로 켜지는지를 세어 이 식에 넣어요. [09-28](https://pheeree.github.io/2026/09/28/mdl-sae-description-length-independent-additivity/)
+
+**CKA (Centered Kernel Alignment)** — 두 표상 집합이 표본들 사이의 관계를 얼마나 같게 그리는지 재는 0~1 사이의 유사도예요. Kornblith 외(2019)가 신경망 표상 비교에 들여왔습니다. [11-06](https://pheeree.github.io/2026/11/06/reef-fingerprint-outlives-function/)
+
+**디코더 코사인 매칭** — 두 SAE가 같은 개념을 배웠는지 확인할 때, 특징의 인덱스는 학습마다 뒤섞이므로 이름으로는 맞출 수 없고 **디코더 열벡터의 방향을** 견줘요. 열벡터를 단위 길이로 정규화해 두면 코사인 유사도가 내적과 같아지고, 두 방향이 이루는 각이 작을수록 1에 가깝습니다. 임계값을 넘으면 "같은 특징"으로 세는데, 그 임계값이 얼마여야 하는가는 **관행으로 정해져 있을 뿐 원리로 정해져 있지 않아요**. [09-24](https://pheeree.github.io/2026/09/24/sae-unstable-features-reproducible-subspaces/)
+
+---
+
+## 모델 구조
+
+압축이 무엇을 건드리는지 읽으려면 건드려지는 물건의 모양을 알아야 해요. 이 줄기는 그 최소한의 배경입니다.
+
+**GQA (Grouped-Query Attention)** — 쿼리 헤드 여러 개가 키·값 투영 하나를 공유하도록 묶는 어텐션이에요. "32/8"은 쿼리 헤드 32개와 키·값 헤드 8개, 곧 네 쿼리가 한 그룹이라는 뜻입니다. [10-14](https://pheeree.github.io/2026/10/14/putri-structured-pruning-perplexity-vs-chance/)
+
+**KV 캐시** — 자기회귀 생성에서 이미 처리한 토큰들의 키(K)·값(V) 벡터를 층마다 저장해 두는 메모리예요. 다음 토큰을 만들 때 다시 계산하지 않고 읽어 쓰며, 생성이 길어질수록 선형으로 커집니다. [10-18](https://pheeree.github.io/2026/10/18/kvarn-kv-cache-error-accumulation-token-scale/)
+
+**전문가 혼합 (mixture of experts, MoE)** — 한 레이어의 피드포워드 블록을 여러 개의 작은 블록(전문가)으로 쪼개 두고, 라우터가 토큰마다 그중 몇 개만 골라 통과시키는 구조예요. 파라미터 총량은 크게 유지하면서 토큰 하나당 실제 연산은 작게 가져가려는 설계고, 대신 "어느 전문가가 필요할지"가 실행 시점까지 정해지지 않아요. 가중치 전체는 여전히 어딘가에 놓여 있어야 하므로, 메모리가 넉넉하지 않은 기기에서는 연산이 아니라 **가중치의 이동**이 비용의 중심이 됩니다. [09-26](https://pheeree.github.io/2026/09/26/freetoken-bandwidth-adaptive-edge-moe-serving/)
+
+**GLU (Gated Linear Unit)** — 입력을 두 행렬로 각각 투영해 한쪽에 활성화 함수를 씌운 뒤 원소별로 곱하고, 다시 하향 투영하는 FFN 구조예요. 한쪽 갈래가 다른 갈래의 통과량을 조절하는 문 구실을 합니다. [10-16](https://pheeree.github.io/2026/10/16/slimmoe-staged-pruning-distillation/)
+
+**RMSNorm** — 벡터를 원소 제곱평균의 제곱근으로 나눠 크기를 맞추는 정규화예요. 학습 가능한 스케일 $$\gamma$$를 곱하면 정규화 뒤의 크기를 모델이 조절할 수 있습니다. 단위 L2 정규화와 달리 결과 노름이 대략 $$\sqrt{d}$$가 돼요. [10-30](https://pheeree.github.io/2026/10/30/hippocampal-linear-attention-write-time-surprise/)
+
+**top-K와 top-p, 그리고 지지집합** — top-K는 확률이 높은 순으로 K개 후보만 남기는 것이고, top-p는 확률을 큰 것부터 더해 누적이 $$p$$를 넘는 지점까지만 남기는 것이에요. 앞쪽은 개수를 고정하고 뒤쪽은 질량을 고정한다는 차이가 있어서, 모델이 확신할 때는 top-p 쪽이 후보를 더 좁게 잡습니다. 지지집합(support)은 확률이 0이 아닌 점들의 집합을 뜻하고요. 잘라 낸 뒤 남은 후보들의 확률 합이 1이 아니게 되므로 다시 1로 맞추는 재정규화가 따라붙어요. [09-18](https://pheeree.github.io/2026/09/18/opd-local-support-matching-failure-modes/)
