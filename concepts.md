@@ -78,6 +78,8 @@ permalink: /concepts/
 
 **분포 밖 (out-of-distribution, OOD)** — 학습 데이터와 다른 분포에서 온 평가 데이터예요. [10-21](https://pheeree.github.io/2026/10/21/strong-teacher-not-needed-distillation-pretraining/)
 
+**메타평가·메타상관 (meta-evaluation, meta-correlation)** — 평가 지표 자체를 평가하는 일이에요. 보통은 지표 점수와 사람 판단의 상관을 재고, 그 상관이 높은 지표를 좋은 지표로 봅니다(WMT 번역 지표 공유과제가 2008년부터 해 온 방식). 메타상관은 한 단계 더 올라가, **두 가지 검증 방식이 매긴 지표 순위가 서로 얼마나 같은지**를 다시 상관으로 잰 값이에요. 그래서 메타상관이 높다는 것은 "지표들의 줄 세우기가 같다"는 뜻이지, 각 지표의 상관 크기까지 맞는다는 뜻은 아닙니다. [12-18](https://pheeree.github.io/2026/12/18/meta-judge-metric-family-meta-correlation/)
+
 ---
 
 ## 표상과 해석

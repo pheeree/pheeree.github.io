@@ -18090,5 +18090,81 @@
   "categories": [
    "cs.CL"
   ]
+ },
+ "2402.12055": {
+  "title": "Are LLM-based Evaluators Confusing NLG Quality Criteria?",
+  "authors": [
+   "Xinyu Hu",
+   "Mingqi Gao",
+   "Sen Hu",
+   "Yang Zhang",
+   "Yicheng Chen",
+   "Teng Xu",
+   "Xiaojun Wan"
+  ],
+  "published": "2024-02-19",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2609.15561": {
+  "title": "Can We Trust the Judges? Validation of Factuality Evaluation Methods via Answer Perturbation",
+  "authors": [
+   "Sarra Gharsallah",
+   "Adele Robaldo",
+   "Mariia Tokareva",
+   "Giovanni Gatti Pinheiro",
+   "Ilyana Guendouz",
+   "Raphaël Troncy",
+   "Paolo Papotti",
+   "Pietro Michiardi"
+  ],
+  "published": "2026-09-14",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2601.22548": {
+  "title": "Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations",
+  "authors": [
+   "Dani Roytburg",
+   "Matthew Bozoukov",
+   "Matthew Nguyen",
+   "Jou Barzdukas",
+   "Mackenzie Puig-Hall",
+   "Narmeen Oozeer"
+  ],
+  "published": "2026-01-30",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ]
+ },
+ "2109.05771": {
+  "title": "Perturbation CheckLists for Evaluating NLG Evaluation Metrics",
+  "authors": [
+   "Ananya B. Sai",
+   "Tanay Dixit",
+   "Dev Yashpal Sheth",
+   "Sreyas Mohan",
+   "Mitesh M. Khapra"
+  ],
+  "published": "2021-09-13",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2603.09403": {
+  "title": "LLM as a Meta-Judge: Synthetic Data for NLP Evaluation Metric Validation",
+  "authors": [
+   "Lukáš Eigler",
+   "Jindřich Libovický",
+   "David Hurych"
+  ],
+  "published": "2026-03-10",
+  "categories": [
+   "cs.CL"
+  ]
  }
 }

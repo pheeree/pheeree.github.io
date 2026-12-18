@@ -6,7 +6,19 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
-## [2026-12-16] 선택은 하는데 답은 못 할 때 — 가지치기가 지운 것과 밀어낸 것, 그리고 둘을 가르는 눈금의 바닥
+## [2026-12-18] 메타상관 0.9는 무엇의 순서를 맞혔나 — 지표 사이의 차이와 한 지표 안의 설정 차이를 표 4로 다시 세기
+
+- **중심**: Lukáš Eigler 외. *LLM as a Meta-Judge: Synthetic Data for NLP Evaluation Metric Validation*. [arXiv:2603.09403](https://arxiv.org/abs/2603.09403) — 분야: cs.CL
+- Ananya B. Sai 외. *Perturbation CheckLists for Evaluating NLG Evaluation Metrics*. [arXiv:2109.05771](https://arxiv.org/abs/2109.05771) — 분야: cs.CL
+- MohammadReza Davari 외. *Reliability of CKA as a Similarity Measure in Deep Learning*. [arXiv:2210.16156](https://arxiv.org/abs/2210.16156) — 분야: cs.LG, cs.AI, cs.CV
+- Xinyu Hu 외. *Are LLM-based Evaluators Confusing NLG Quality Criteria?*. [arXiv:2402.12055](https://arxiv.org/abs/2402.12055) — 분야: cs.CL
+- Mert Cemri 외. *Why Do Multi-Agent LLM Systems Fail?*. [arXiv:2503.13657](https://arxiv.org/abs/2503.13657) — 분야: cs.AI
+- Dani Roytburg 외. *Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations*. [arXiv:2601.22548](https://arxiv.org/abs/2601.22548) — 분야: cs.CL, cs.AI, cs.LG
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Sarra Gharsallah 외. *Can We Trust the Judges? Validation of Factuality Evaluation Methods via Answer Perturbation*. [arXiv:2609.15561](https://arxiv.org/abs/2609.15561) — 분야: cs.CL
+- Stylianos Psychias 외. *LLM Evaluation Discrepancies and How to Prevent Them*. [arXiv:2612.11906](https://arxiv.org/abs/2612.11906) — 분야: cs.SE, cs.AI
+
+## [2026-12-16] 선택은 하는데 답은 못 할 때 — 첫 토큰 순위·회수율·예시 하나로 강등과 소실을 가르기
 
 - **중심**: Rui Wen 외. *The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer*. [arXiv:2606.17609](https://arxiv.org/abs/2606.17609) — 분야: cs.CL
 - Peter West 외. *The Generative AI Paradox: "What It Can Create, It May Not Understand"*. [arXiv:2311.00059](https://arxiv.org/abs/2311.00059) — 분야: cs.AI, cs.CL, cs.CV, cs.LG

@@ -1704,3 +1704,16 @@
     어떤 눈금인지 따진다.
   switch_notice: false
   branch: null
+- date: 2026-12-18
+  slug: meta-judge-metric-family-meta-correlation
+  source: 2603.09403
+  path: b-focus
+  focus_q: Q10
+  nth: 1
+  purpose: >
+    (a) 12-16·12-15·12-13 글 후보 전부 미도착, (b) 0건 → (b-focus) 초점 수집분(검색어 evaluation metric validity)에서
+    목적에 가장 가까운 6순위 LLM as a Meta-Judge를 픽(1순위 CASCADE는 지식 그래프 정제라 목적과 멂). pheeree가 고른 재료 아님.
+    목적: Q10 질문 ①·③ — 사람 판단 없이 지표를 검증한다는 메타 눈금(메타상관 0.9)이 지표 계열 간 굵은 차이를 비추는지
+    계열 안 세밀한 순서를 비추는지를 표 4 재계산(가족 평균·잔차·순열 대조)으로 가른다.
+  switch_notice: false
+  branch: 메타 눈금의 순위 일치가 검증 대상들 사이의 굵은 차이로 부풀려지는가 — 눈금 검증의 해상도 (Q10 ①·③ 사이)

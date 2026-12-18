@@ -1,8 +1,26 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-18-meta-judge-metric-family-meta-correlation:
+  title: "메타상관 0.9는 무엇의 순서를 맞혔나 — 지표 사이의 차이와 한 지표 안의 설정 차이를 표 4로 다시 세기"
+  central:
+    id: "2603.09403"
+    title: "LLM as a Meta-Judge: Synthetic Data for NLP Evaluation Metric Validation"
+    authors: "Lukáš Eigler 외"
+    keywords: "cs.CL"
+    url: "https://arxiv.org/abs/2603.09403"
+  referenced:
+    - { id: "2109.05771", title: "Perturbation CheckLists for Evaluating NLG Evaluation Metrics", authors: "Ananya B. Sai 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2109.05771" }
+    - { id: "2210.16156", title: "Reliability of CKA as a Similarity Measure in Deep Learning", authors: "MohammadReza Davari 외", keywords: "cs.LG, cs.AI, cs.CV", url: "https://arxiv.org/abs/2210.16156" }
+    - { id: "2402.12055", title: "Are LLM-based Evaluators Confusing NLG Quality Criteria?", authors: "Xinyu Hu 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2402.12055" }
+    - { id: "2503.13657", title: "Why Do Multi-Agent LLM Systems Fail?", authors: "Mert Cemri 외", keywords: "cs.AI", url: "https://arxiv.org/abs/2503.13657" }
+    - { id: "2601.22548", title: "Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations", authors: "Dani Roytburg 외", keywords: "cs.CL, cs.AI, cs.LG", url: "https://arxiv.org/abs/2601.22548" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2609.15561", title: "Can We Trust the Judges? Validation of Factuality Evaluation Methods via Answer Perturbation", authors: "Sarra Gharsallah 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2609.15561" }
+    - { id: "2612.11906", title: "LLM Evaluation Discrepancies and How to Prevent Them", authors: "Stylianos Psychias 외", keywords: "cs.SE, cs.AI", url: "https://arxiv.org/abs/2612.11906" }
+
 2026-12-16-benchmark-illusion-demotion-not-erasure:
-  title: "선택은 하는데 답은 못 할 때 — 가지치기가 지운 것과 밀어낸 것, 그리고 둘을 가르는 눈금의 바닥"
+  title: "선택은 하는데 답은 못 할 때 — 첫 토큰 순위·회수율·예시 하나로 강등과 소실을 가르기"
   central:
     id: "2606.17609"
     title: "The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer"
