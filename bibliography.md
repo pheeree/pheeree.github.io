@@ -6,6 +6,21 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-19] 1 dB는 몇 점인가 — MXFP4 개선 사다리에서 텐서 눈금 QSNR과 퍼플렉시티가 정확도 순서를 맞힌 칸과 못 맞힌 칸
+
+- **중심**: Jatin Chhugani 외. *Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction*. [arXiv:2603.08713](https://arxiv.org/abs/2603.08713) — 분야: cs.AR, cs.AI, cs.LG, cs.PF
+- Ananya B. Sai 외. *Perturbation CheckLists for Evaluating NLG Evaluation Metrics*. [arXiv:2109.05771](https://arxiv.org/abs/2109.05771) — 분야: cs.CL
+- Ajay Jaiswal 외. *Compressing LLMs: The Truth is Rarely Pure and Never Simple*. [arXiv:2310.01382](https://arxiv.org/abs/2310.01382) — 분야: cs.CL, cs.LG
+- Mert Cemri 외. *Why Do Multi-Agent LLM Systems Fail?*. [arXiv:2503.13657](https://arxiv.org/abs/2503.13657) — 분야: cs.AI
+- Albert Tseng 외. *Model-Preserving Adaptive Rounding*. [arXiv:2505.22988](https://arxiv.org/abs/2505.22988) — 분야: cs.LG, cs.AI
+- Vage Egiazarian 외. *Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization*. [arXiv:2509.23202](https://arxiv.org/abs/2509.23202) — 분야: cs.LG
+- Manyi Zhang 외. *Benchmarking Post-Training Quantization of Large Language Models under Microscaling Floating Point Formats*. [arXiv:2601.09555](https://arxiv.org/abs/2601.09555) — 분야: cs.CL, cs.AI
+- Bruce Changlong Xu. *Activation Sensitivity as a Unifying Principle for Post-Training Quantization*. [arXiv:2601.11663](https://arxiv.org/abs/2601.11663) — 분야: cs.LG, cs.AI
+- Marco Federici 외. *Dissecting Quantization Error: A Concentration-Alignment Perspective*. [arXiv:2603.04359](https://arxiv.org/abs/2603.04359) — 분야: cs.LG, cs.AI
+- Musa Cim 외. *Diagnosing FP4 inference: a layer-wise and block-wise sensitivity analysis of NVFP4 and MXFP4*. [arXiv:2603.08747](https://arxiv.org/abs/2603.08747) — 분야: cs.AR, cs.AI
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Hoonki Lee 외. *Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes*. [arXiv:2611.34402](https://arxiv.org/abs/2611.34402) — 분야: cs.LG, cs.AR, cs.CL
+
 ## [2026-12-18] 메타상관 0.9는 무엇의 순서를 맞혔나 — 지표 사이의 차이와 한 지표 안의 설정 차이를 표 4로 다시 세기
 
 - **중심**: Lukáš Eigler 외. *LLM as a Meta-Judge: Synthetic Data for NLP Evaluation Metric Validation*. [arXiv:2603.09403](https://arxiv.org/abs/2603.09403) — 분야: cs.CL

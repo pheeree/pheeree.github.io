@@ -18166,5 +18166,82 @@
   "categories": [
    "cs.CL"
   ]
+ },
+ "2601.11663": {
+  "title": "Activation Sensitivity as a Unifying Principle for Post-Training Quantization",
+  "authors": [
+   "Bruce Changlong Xu"
+  ],
+  "published": "2026-01-15",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2603.08713": {
+  "title": "Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction",
+  "authors": [
+   "Jatin Chhugani",
+   "Geonhwa Jeong",
+   "Bor-Yiing Su",
+   "Yunjie Pan",
+   "Hanmei Yang",
+   "Aayush Ankit",
+   "Jiecao Yu",
+   "Summer Deng",
+   "Yunqing Chen",
+   "Nadathur Satish",
+   "Changkyu Kim"
+  ],
+  "published": "2026-01-30",
+  "categories": [
+   "cs.AR",
+   "cs.AI",
+   "cs.LG",
+   "cs.PF"
+  ]
+ },
+ "2603.08747": {
+  "title": "Diagnosing FP4 inference: a layer-wise and block-wise sensitivity analysis of NVFP4 and MXFP4",
+  "authors": [
+   "Musa Cim",
+   "Burak Topcu",
+   "Mahmut Taylan Kandemir"
+  ],
+  "published": "2026-03-05",
+  "categories": [
+   "cs.AR",
+   "cs.AI"
+  ]
+ },
+ "2611.34402": {
+  "title": "Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes",
+  "authors": [
+   "Hoonki Lee",
+   "Haechan Shin",
+   "Hyuntaek Jung",
+   "Yeonu Choi",
+   "Sangyeob Kim"
+  ],
+  "published": "2026-11-25",
+  "categories": [
+   "cs.LG",
+   "cs.AR",
+   "cs.CL"
+  ]
+ },
+ "2603.04359": {
+  "title": "Dissecting Quantization Error: A Concentration-Alignment Perspective",
+  "authors": [
+   "Marco Federici",
+   "Boris van Breugel",
+   "Paul Whatmough",
+   "Markus Nagel"
+  ],
+  "published": "2026-03-04",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
  }
 }

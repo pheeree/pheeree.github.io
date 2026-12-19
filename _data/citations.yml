@@ -1,6 +1,27 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-19-mxfp4-qsnr-ladder-resolution:
+  title: "1 dB는 몇 점인가 — MXFP4 개선 사다리에서 텐서 눈금 QSNR과 퍼플렉시티가 정확도 순서를 맞힌 칸과 못 맞힌 칸"
+  central:
+    id: "2603.08713"
+    title: "Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction"
+    authors: "Jatin Chhugani 외"
+    keywords: "cs.AR, cs.AI, cs.LG, cs.PF"
+    url: "https://arxiv.org/abs/2603.08713"
+  referenced:
+    - { id: "2109.05771", title: "Perturbation CheckLists for Evaluating NLG Evaluation Metrics", authors: "Ananya B. Sai 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2109.05771" }
+    - { id: "2310.01382", title: "Compressing LLMs: The Truth is Rarely Pure and Never Simple", authors: "Ajay Jaiswal 외", keywords: "cs.CL, cs.LG", url: "https://arxiv.org/abs/2310.01382" }
+    - { id: "2503.13657", title: "Why Do Multi-Agent LLM Systems Fail?", authors: "Mert Cemri 외", keywords: "cs.AI", url: "https://arxiv.org/abs/2503.13657" }
+    - { id: "2505.22988", title: "Model-Preserving Adaptive Rounding", authors: "Albert Tseng 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2505.22988" }
+    - { id: "2509.23202", title: "Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization", authors: "Vage Egiazarian 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2509.23202" }
+    - { id: "2601.09555", title: "Benchmarking Post-Training Quantization of Large Language Models under Microscaling Floating Point Formats", authors: "Manyi Zhang 외", keywords: "cs.CL, cs.AI", url: "https://arxiv.org/abs/2601.09555" }
+    - { id: "2601.11663", title: "Activation Sensitivity as a Unifying Principle for Post-Training Quantization", authors: "Bruce Changlong Xu", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2601.11663" }
+    - { id: "2603.04359", title: "Dissecting Quantization Error: A Concentration-Alignment Perspective", authors: "Marco Federici 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2603.04359" }
+    - { id: "2603.08747", title: "Diagnosing FP4 inference: a layer-wise and block-wise sensitivity analysis of NVFP4 and MXFP4", authors: "Musa Cim 외", keywords: "cs.AR, cs.AI", url: "https://arxiv.org/abs/2603.08747" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2611.34402", title: "Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes", authors: "Hoonki Lee 외", keywords: "cs.LG, cs.AR, cs.CL", url: "https://arxiv.org/abs/2611.34402" }
+
 2026-12-18-meta-judge-metric-family-meta-correlation:
   title: "메타상관 0.9는 무엇의 순서를 맞혔나 — 지표 사이의 차이와 한 지표 안의 설정 차이를 표 4로 다시 세기"
   central:

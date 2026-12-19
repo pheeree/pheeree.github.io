@@ -32,6 +32,8 @@ permalink: /concepts/
 
 **샤프닝 (sharpening)** — 확률 분포를 이미 확률이 높은 쪽으로 더 몰아 날카롭게 만드는 일이에요. 새로운 답을 찾기보다 기존 선호를 굳힙니다. [11-19](https://pheeree.github.io/2026/11/19/unsupervised-rlvr-collapse-step-prior-gauge/)
 
+**마이크로스케일링 블록 스케일 (microscaling, MX)** — 낮은 비트의 값 여러 개(MXFP4는 32개, NVFP4는 16개)를 한 블록으로 묶고, 블록마다 공유 스케일 하나를 두어 표현 범위를 맞추는 양자화 형식이에요. 지수 하나를 여러 가수가 나눠 쓰는 블록 부동소수점의 계열입니다. 손잡이는 둘이에요. 블록 크기(작을수록 블록 안 값들이 비슷해 오차가 줄어요)와 스케일의 정밀도(MXFP4의 E8M0은 2의 거듭제곱만, NVFP4의 E4M3은 가수 3비트까지 표현해요). [09-03](https://pheeree.github.io/2026/09/03/recursive-reasoning-quantization-activation-granularity/) · [12-19](https://pheeree.github.io/2026/12/19/mxfp4-qsnr-ladder-resolution/)
+
 ---
 
 ## 학습과 감독
@@ -79,6 +81,8 @@ permalink: /concepts/
 **분포 밖 (out-of-distribution, OOD)** — 학습 데이터와 다른 분포에서 온 평가 데이터예요. [10-21](https://pheeree.github.io/2026/10/21/strong-teacher-not-needed-distillation-pretraining/)
 
 **메타평가·메타상관 (meta-evaluation, meta-correlation)** — 평가 지표 자체를 평가하는 일이에요. 보통은 지표 점수와 사람 판단의 상관을 재고, 그 상관이 높은 지표를 좋은 지표로 봅니다(WMT 번역 지표 공유과제가 2008년부터 해 온 방식). 메타상관은 한 단계 더 올라가, **두 가지 검증 방식이 매긴 지표 순위가 서로 얼마나 같은지**를 다시 상관으로 잰 값이에요. 그래서 메타상관이 높다는 것은 "지표들의 줄 세우기가 같다"는 뜻이지, 각 지표의 상관 크기까지 맞는다는 뜻은 아닙니다. [12-18](https://pheeree.github.io/2026/12/18/meta-judge-metric-family-meta-correlation/)
+
+**QSNR (양자화 신호 대 잡음비)** — 원래 텐서의 원소 제곱합을, 원래 텐서와 양자화한 텐서의 차이의 제곱합으로 나눈 비를 데시벨로 적은 값이에요. 3 dB가 오르면 오차 에너지가 약 절반이 됩니다. 레이블 없이 텐서 하나로 계산되어 양자화 형식을 빠르게 견주는 데 쓰여요. 다만 제곱합이라 **큰 원소의 오차가 값을 지배하고**, 층 하나의 국소 오차라서 출력 수준의 손상과 비례하지 않을 수 있어요. [12-19](https://pheeree.github.io/2026/12/19/mxfp4-qsnr-ladder-resolution/)
 
 ---
 
