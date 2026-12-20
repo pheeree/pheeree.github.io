@@ -1,6 +1,30 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-20-oscar-kv-cache-gauge-ladder-skipped-rung:
+  title: "오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계"
+  central:
+    id: "2605.19660"
+    title: "OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond"
+    authors: "Zunhai Su 외"
+    keywords: "cs.LG, cs.CL"
+    url: "https://arxiv.org/abs/2605.19660"
+  referenced:
+    - { id: "2411.00640", title: "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations", authors: "Evan Miller", keywords: "stat.AP, cs.CL", url: "https://arxiv.org/abs/2411.00640" }
+    - { id: "2502.04420", title: "KVTuner: Sensitivity-Aware Layer-Wise Mixed-Precision KV Cache Quantization for Efficient and Nearly Lossless LLM Inference", authors: "Xing Li 외", keywords: "cs.LG, cs.AI, cs.CL", url: "https://arxiv.org/abs/2502.04420" }
+    - { id: "2503.01747", title: "Position: Don't Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints", authors: "Sam Bowyer 외", keywords: "cs.AI, cs.LG, stat.ML", url: "https://arxiv.org/abs/2503.01747" }
+    - { id: "2504.19874", title: "TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate", authors: "Amir Zandieh 외", keywords: "cs.LG, cs.AI, cs.DB, cs.DS", url: "https://arxiv.org/abs/2504.19874" }
+    - { id: "2505.22988", title: "Model-Preserving Adaptive Rounding", authors: "Albert Tseng 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2505.22988" }
+    - { id: "2508.04257", title: "KVSink: Understanding and Enhancing the Preservation of Attention Sinks in KV Cache Quantization for LLMs", authors: "Zunhai Su, Kehong Yuan", keywords: "cs.CL", url: "https://arxiv.org/abs/2508.04257" }
+    - { id: "2509.23202", title: "Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization", authors: "Vage Egiazarian 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2509.23202" }
+    - { id: "2512.19206", title: "MixKVQ: Query-Aware Mixed-Precision KV Cache Quantization for Long-Context Reasoning", authors: "Tao Zhang 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2512.19206" }
+    - { id: "2605.03562", title: "HeadQ: Model-Visible Distortion and Score-Space Correction for KV-Cache Quantization", authors: "Jorge L. Ruiz Williams", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2605.03562" }
+    - { id: "2605.17170", title: "TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks", authors: "Hanzhang Shen 외", keywords: "cs.LG, cs.DC", url: "https://arxiv.org/abs/2605.17170" }
+    - { id: "2605.17757", title: "OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization", authors: "Zhongzhu Zhou 외", keywords: "cs.LG, cs.AI, cs.DC, cs.PF", url: "https://arxiv.org/abs/2605.17757" }
+    - { id: "2606.03458", title: "KVarN: Variance-Normalized KV-Cache Quantization Mitigates Error Accumulation in Reasoning Tasks", authors: "Lorenz K. Muller 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2606.03458" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2612.03029", title: "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error", authors: "Shrey Shah, Rohith Kukkala", keywords: "cs.LG", url: "https://arxiv.org/abs/2612.03029" }
+
 2026-12-19-mxfp4-qsnr-ladder-resolution:
   title: "1 dB는 몇 점인가 — MXFP4 개선 사다리에서 텐서 눈금 QSNR과 퍼플렉시티가 정확도 순서를 맞힌 칸과 못 맞힌 칸"
   central:

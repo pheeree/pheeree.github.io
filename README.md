@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-20 — [오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계](https://pheeree.github.io/2026/12/20/oscar-kv-cache-gauge-ladder-skipped-rung/)
 - 2026-12-19 — [1 dB는 몇 점인가 — MXFP4 개선 사다리에서 텐서 눈금 QSNR과 퍼플렉시티가 정확도 순서를 맞힌 칸과 못 맞힌 칸](https://pheeree.github.io/2026/12/19/mxfp4-qsnr-ladder-resolution/)
 - 2026-12-18 — [메타상관 0.9는 무엇의 순서를 맞혔나 — 지표 사이의 차이와 한 지표 안의 설정 차이를 표 4로 다시 세기](https://pheeree.github.io/2026/12/18/meta-judge-metric-family-meta-correlation/)
 - 2026-12-16 — [선택은 하는데 답은 못 할 때 — 첫 토큰 순위·회수율·예시 하나로 강등과 소실을 가르기](https://pheeree.github.io/2026/12/16/benchmark-illusion-demotion-not-erasure/)

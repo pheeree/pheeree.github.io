@@ -6,6 +6,24 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-20] 오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계
+
+- **중심**: Zunhai Su 외. *OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond*. [arXiv:2605.19660](https://arxiv.org/abs/2605.19660) — 분야: cs.LG, cs.CL
+- Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations*. [arXiv:2411.00640](https://arxiv.org/abs/2411.00640) — 분야: stat.AP, cs.CL
+- Xing Li 외. *KVTuner: Sensitivity-Aware Layer-Wise Mixed-Precision KV Cache Quantization for Efficient and Nearly Lossless LLM Inference*. [arXiv:2502.04420](https://arxiv.org/abs/2502.04420) — 분야: cs.LG, cs.AI, cs.CL
+- Sam Bowyer 외. *Position: Don't Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints*. [arXiv:2503.01747](https://arxiv.org/abs/2503.01747) — 분야: cs.AI, cs.LG, stat.ML
+- Amir Zandieh 외. *TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate*. [arXiv:2504.19874](https://arxiv.org/abs/2504.19874) — 분야: cs.LG, cs.AI, cs.DB, cs.DS
+- Albert Tseng 외. *Model-Preserving Adaptive Rounding*. [arXiv:2505.22988](https://arxiv.org/abs/2505.22988) — 분야: cs.LG, cs.AI
+- Zunhai Su, Kehong Yuan. *KVSink: Understanding and Enhancing the Preservation of Attention Sinks in KV Cache Quantization for LLMs*. [arXiv:2508.04257](https://arxiv.org/abs/2508.04257) — 분야: cs.CL
+- Vage Egiazarian 외. *Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization*. [arXiv:2509.23202](https://arxiv.org/abs/2509.23202) — 분야: cs.LG
+- Tao Zhang 외. *MixKVQ: Query-Aware Mixed-Precision KV Cache Quantization for Long-Context Reasoning*. [arXiv:2512.19206](https://arxiv.org/abs/2512.19206) — 분야: cs.LG, cs.AI
+- Jorge L. Ruiz Williams. *HeadQ: Model-Visible Distortion and Score-Space Correction for KV-Cache Quantization*. [arXiv:2605.03562](https://arxiv.org/abs/2605.03562) — 분야: cs.LG, cs.AI
+- Hanzhang Shen 외. *TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks*. [arXiv:2605.17170](https://arxiv.org/abs/2605.17170) — 분야: cs.LG, cs.DC
+- Zhongzhu Zhou 외. *OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization*. [arXiv:2605.17757](https://arxiv.org/abs/2605.17757) — 분야: cs.LG, cs.AI, cs.DC, cs.PF
+- Lorenz K. Muller 외. *KVarN: Variance-Normalized KV-Cache Quantization Mitigates Error Accumulation in Reasoning Tasks*. [arXiv:2606.03458](https://arxiv.org/abs/2606.03458) — 분야: cs.LG
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Shrey Shah, Rohith Kukkala. *Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error*. [arXiv:2612.03029](https://arxiv.org/abs/2612.03029) — 분야: cs.LG
+
 ## [2026-12-19] 1 dB는 몇 점인가 — MXFP4 개선 사다리에서 텐서 눈금 QSNR과 퍼플렉시티가 정확도 순서를 맞힌 칸과 못 맞힌 칸
 
 - **중심**: Jatin Chhugani 외. *Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction*. [arXiv:2603.08713](https://arxiv.org/abs/2603.08713) — 분야: cs.AR, cs.AI, cs.LG, cs.PF

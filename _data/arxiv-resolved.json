@@ -18243,5 +18243,116 @@
    "cs.LG",
    "cs.AI"
   ]
+ },
+ "2504.19874": {
+  "title": "TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate",
+  "authors": [
+   "Amir Zandieh",
+   "Majid Daliri",
+   "Majid Hadian",
+   "Vahab Mirrokni"
+  ],
+  "published": "2025-04-28",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.DB",
+   "cs.DS"
+  ]
+ },
+ "2605.17170": {
+  "title": "TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks",
+  "authors": [
+   "Hanzhang Shen",
+   "Haoran Wu",
+   "Yiren Zhao",
+   "Robert Mullins"
+  ],
+  "published": "2026-05-16",
+  "categories": [
+   "cs.LG",
+   "cs.DC"
+  ]
+ },
+ "2612.03029": {
+  "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+  "authors": [
+   "Shrey Shah",
+   "Rohith Kukkala"
+  ],
+  "published": "2026-12-02",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2605.19660": {
+  "title": "OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond",
+  "authors": [
+   "Zunhai Su",
+   "Rui Yang",
+   "Chao Zhang",
+   "Yaxiu Liu",
+   "Yifan Zhang",
+   "Wei Wu",
+   "Jing Xiong",
+   "Dayou Du",
+   "Xialie Zhuang",
+   "Yulei Qian",
+   "Jianchao Tan",
+   "Yuchen Xie",
+   "Yik-Chung Wu",
+   "Hongxia Yang",
+   "Ngai Wong"
+  ],
+  "published": "2026-05-19",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2503.01747": {
+  "title": "Position: Don't Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints",
+  "authors": [
+   "Sam Bowyer",
+   "Laurence Aitchison",
+   "Desi R. Ivanova"
+  ],
+  "published": "2025-03-03",
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "stat.ML"
+  ]
+ },
+ "2605.03562": {
+  "title": "HeadQ: Model-Visible Distortion and Score-Space Correction for KV-Cache Quantization",
+  "authors": [
+   "Jorge L. Ruiz Williams"
+  ],
+  "published": "2026-05-05",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2502.04420": {
+  "title": "KVTuner: Sensitivity-Aware Layer-Wise Mixed-Precision KV Cache Quantization for Efficient and Nearly Lossless LLM Inference",
+  "authors": [
+   "Xing Li",
+   "Zeyu Xing",
+   "Yiming Li",
+   "Linping Qu",
+   "Hui-Ling Zhen",
+   "Wulong Liu",
+   "Yiwu Yao",
+   "Sinno Jialin Pan",
+   "Mingxuan Yuan"
+  ],
+  "published": "2025-02-06",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ]
  }
 }

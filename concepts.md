@@ -34,6 +34,8 @@ permalink: /concepts/
 
 **마이크로스케일링 블록 스케일 (microscaling, MX)** — 낮은 비트의 값 여러 개(MXFP4는 32개, NVFP4는 16개)를 한 블록으로 묶고, 블록마다 공유 스케일 하나를 두어 표현 범위를 맞추는 양자화 형식이에요. 지수 하나를 여러 가수가 나눠 쓰는 블록 부동소수점의 계열입니다. 손잡이는 둘이에요. 블록 크기(작을수록 블록 안 값들이 비슷해 오차가 줄어요)와 스케일의 정밀도(MXFP4의 E8M0은 2의 거듭제곱만, NVFP4의 E4M3은 가수 3비트까지 표현해요). [09-03](https://pheeree.github.io/2026/09/03/recursive-reasoning-quantization-activation-granularity/) · [12-19](https://pheeree.github.io/2026/12/19/mxfp4-qsnr-ladder-resolution/)
 
+**하다마드 회전 (Hadamard rotation)** — 양자화 전에 벡터에 직교 행렬(성분이 ±1인 하다마드 행렬을 정규화한 것)을 곱해, 몇몇 채널에 몰린 큰 값을 모든 채널에 고르게 펴는 처리예요. 직교 변환이라 쿼리와 키에 같은 회전을 걸면 내적, 곧 어텐션 점수는 그대로 보존됩니다. 가중치를 2비트로 내린 QuIP(2023)의 비간섭 처리에서 출발해, QuaRot이 활성값과 KV 캐시로 넓혔어요. 채널 쪽 이상치는 고르게 하지만 **토큰마다 크기가 다른 문제는 건드리지 못해서**, KV 캐시에서는 그 위에 토큰 스케일을 따로 맞추는 처방이 얹히곤 해요. [10-18](https://pheeree.github.io/2026/10/18/kvarn-kv-cache-error-accumulation-token-scale/) · [12-20](https://pheeree.github.io/2026/12/20/oscar-kv-cache-gauge-ladder-skipped-rung/)
+
 ---
 
 ## 학습과 감독
@@ -123,3 +125,5 @@ permalink: /concepts/
 **RMSNorm** — 벡터를 원소 제곱평균의 제곱근으로 나눠 크기를 맞추는 정규화예요. 학습 가능한 스케일 $$\gamma$$를 곱하면 정규화 뒤의 크기를 모델이 조절할 수 있습니다. 단위 L2 정규화와 달리 결과 노름이 대략 $$\sqrt{d}$$가 돼요. [10-30](https://pheeree.github.io/2026/10/30/hippocampal-linear-attention-write-time-surprise/)
 
 **top-K와 top-p, 그리고 지지집합** — top-K는 확률이 높은 순으로 K개 후보만 남기는 것이고, top-p는 확률을 큰 것부터 더해 누적이 $$p$$를 넘는 지점까지만 남기는 것이에요. 앞쪽은 개수를 고정하고 뒤쪽은 질량을 고정한다는 차이가 있어서, 모델이 확신할 때는 top-p 쪽이 후보를 더 좁게 잡습니다. 지지집합(support)은 확률이 0이 아닌 점들의 집합을 뜻하고요. 잘라 낸 뒤 남은 후보들의 확률 합이 1이 아니게 되므로 다시 1로 맞추는 재정규화가 따라붙어요. [09-18](https://pheeree.github.io/2026/09/18/opd-local-support-matching-failure-modes/)
+
+**어텐션 싱크 (attention sink)** — 내용과 무관하게 첫 토큰이나 구두점 같은 몇몇 토큰에 어텐션 점수가 크게 몰리는 현상, 또는 그 토큰이에요. 소프트맥스는 점수의 합이 1이어야 해서 "아무것도 보지 않음"을 고를 수 없으므로, 헤드가 값 벡터가 작은 토큰에 질량을 몰아 출력에 거의 영향을 주지 않는 쪽으로 학습된다는 설명이 널리 쓰여요. 이 토큰들은 쿼리·키·값의 노름이 유난히 작게 나타나는 경우가 많아서, 여러 토큰이 양자화 범위를 나눠 쓰는 방식에서는 범위를 넓히는 쪽으로 작용하고, 손상되면 어텐션 분포 전체가 흔들려요. 그래서 KV 캐시 양자화는 이 토큰을 고정밀로 따로 두거나 노름 차이를 맞추는 식으로 다뤄요. [11-11](https://pheeree.github.io/2026/11/11/kvquant-kv-cache-scaling-granularity/) · [12-20](https://pheeree.github.io/2026/12/20/oscar-kv-cache-gauge-ladder-skipped-rung/)
