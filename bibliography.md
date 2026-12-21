@@ -6,6 +6,16 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-21] 무작위 열 128개는 상위 열 이득의 4분의 1을 냈다 — SALTQ의 2차 모멘트 눈금이 보호에는 거의 말이 없고 학습 할당에는 말이 많은 이유
+
+- **중심**: Jingze Ge 외. *SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning*. [arXiv:2612.24385](https://arxiv.org/abs/2612.24385) — 분야: cs.LG
+- Jinuk Kim 외. *GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance*. [arXiv:2505.07004](https://arxiv.org/abs/2505.07004) — 분야: cs.LG
+- Albert Tseng 외. *Model-Preserving Adaptive Rounding*. [arXiv:2505.22988](https://arxiv.org/abs/2505.22988) — 분야: cs.LG, cs.AI
+- Bruce Changlong Xu. *Activation Sensitivity as a Unifying Principle for Post-Training Quantization*. [arXiv:2601.11663](https://arxiv.org/abs/2601.11663) — 분야: cs.LG, cs.AI
+- Jiameng Li 외. *C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs*. [arXiv:2607.21076](https://arxiv.org/abs/2607.21076) — 분야: cs.CV
+- Amogh Singh. *Certifying Compressed Language Models: An Audit and a Statistical Toolkit*. [arXiv:2608.15046](https://arxiv.org/abs/2608.15046) — 분야: cs.LG
+- Shrey Shah, Rohith Kukkala. *Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error*. [arXiv:2612.03029](https://arxiv.org/abs/2612.03029) — 분야: cs.LG
+
 ## [2026-12-20] 오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계
 
 - **중심**: Zunhai Su 외. *OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond*. [arXiv:2605.19660](https://arxiv.org/abs/2605.19660) — 분야: cs.LG, cs.CL

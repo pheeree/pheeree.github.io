@@ -1,6 +1,22 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-21-saltq-second-moment-gauge-random-control:
+  title: "무작위 열 128개는 상위 열 이득의 4분의 1을 냈다 — SALTQ의 2차 모멘트 눈금이 보호에는 거의 말이 없고 학습 할당에는 말이 많은 이유"
+  central:
+    id: "2612.24385"
+    title: "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning"
+    authors: "Jingze Ge 외"
+    keywords: "cs.LG"
+    url: "https://arxiv.org/abs/2612.24385"
+  referenced:
+    - { id: "2505.07004", title: "GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance", authors: "Jinuk Kim 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2505.07004" }
+    - { id: "2505.22988", title: "Model-Preserving Adaptive Rounding", authors: "Albert Tseng 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2505.22988" }
+    - { id: "2601.11663", title: "Activation Sensitivity as a Unifying Principle for Post-Training Quantization", authors: "Bruce Changlong Xu", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2601.11663" }
+    - { id: "2607.21076", title: "C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs", authors: "Jiameng Li 외", keywords: "cs.CV", url: "https://arxiv.org/abs/2607.21076" }
+    - { id: "2608.15046", title: "Certifying Compressed Language Models: An Audit and a Statistical Toolkit", authors: "Amogh Singh", keywords: "cs.LG", url: "https://arxiv.org/abs/2608.15046" }
+    - { id: "2612.03029", title: "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error", authors: "Shrey Shah, Rohith Kukkala", keywords: "cs.LG", url: "https://arxiv.org/abs/2612.03029" }
+
 2026-12-20-oscar-kv-cache-gauge-ladder-skipped-rung:
   title: "오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계"
   central:

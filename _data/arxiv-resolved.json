@@ -18354,5 +18354,47 @@
    "cs.AI",
    "cs.CL"
   ]
+ },
+ "2607.21076": {
+  "title": "C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs",
+  "authors": [
+   "Jiameng Li",
+   "Han Zhou",
+   "Matthew B. Blaschko"
+  ],
+  "published": "2026-07-23",
+  "categories": [
+   "cs.CV"
+  ]
+ },
+ "2505.07004": {
+  "title": "GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance",
+  "authors": [
+   "Jinuk Kim",
+   "Marwa El Halabi",
+   "Wonpyo Park",
+   "Clemens JS Schaefer",
+   "Deokjae Lee",
+   "Yeonhong Park",
+   "Jae W. Lee",
+   "Hyun Oh Song"
+  ],
+  "published": "2025-05-11",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2612.24385": {
+  "title": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+  "authors": [
+   "Jingze Ge",
+   "Yun Liu",
+   "Wanqi Dong",
+   "Xue Geng"
+  ],
+  "published": "2026-12-15",
+  "categories": [
+   "cs.LG"
+  ]
  }
 }

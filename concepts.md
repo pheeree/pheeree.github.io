@@ -36,6 +36,8 @@ permalink: /concepts/
 
 **하다마드 회전 (Hadamard rotation)** — 양자화 전에 벡터에 직교 행렬(성분이 ±1인 하다마드 행렬을 정규화한 것)을 곱해, 몇몇 채널에 몰린 큰 값을 모든 채널에 고르게 펴는 처리예요. 직교 변환이라 쿼리와 키에 같은 회전을 걸면 내적, 곧 어텐션 점수는 그대로 보존됩니다. 가중치를 2비트로 내린 QuIP(2023)의 비간섭 처리에서 출발해, QuaRot이 활성값과 KV 캐시로 넓혔어요. 채널 쪽 이상치는 고르게 하지만 **토큰마다 크기가 다른 문제는 건드리지 못해서**, KV 캐시에서는 그 위에 토큰 스케일을 따로 맞추는 처방이 얹히곤 해요. [10-18](https://pheeree.github.io/2026/10/18/kvarn-kv-cache-error-accumulation-token-scale/) · [12-20](https://pheeree.github.io/2026/12/20/oscar-kv-cache-gauge-ladder-skipped-rung/)
 
+**양자화 인지 훈련 (quantization-aware training, QAT)** — 학습 중 순전파에서 가중치를 배포할 비트폭으로 실제로 반올림해 보고, 역전파에서는 반올림의 기울기를 1로 두고 통과시키는(직선 통과 추정량, STE) 방식으로 고정밀 잠재 가중치를 갱신해요. 모델이 반올림된 상태에서 손실을 줄이도록 배우니 훈련 후 양자화(PTQ)보다 낮은 비트에서 강하지만, 모든 가중치의 기울기를 계산해야 해서 비싸요. 그래서 최근 갈래는 학습할 범위를 줄이는 쪽으로 가요 — 그룹 영점·스케일만 학습하거나(QA-LoRA·PEQA), 2차 근사로 고른 소수의 열만 학습하거나(SALTQ). [12-21](https://pheeree.github.io/2026/12/21/saltq-second-moment-gauge-random-control/)
+
 ---
 
 ## 학습과 감독
