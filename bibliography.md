@@ -6,6 +6,17 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-22] 한 텐서 안에서는 0.98, 텐서 사이에서는 −0.49 — 하드웨어 인지 양자화에서 같은 눈금이 비교 축에 따라 맞고 틀리는 자리
+
+- **중심**: Muhammad Ahmad 외. *Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator*. [arXiv:2612.31117](https://arxiv.org/abs/2612.31117) — 분야: cs.AI
+- Clemens JS Schaefer 외. *Augmenting Hessians with Inter-Layer Dependencies for Mixed-Precision Post-Training Quantization*. [arXiv:2306.04879](https://arxiv.org/abs/2306.04879) — 분야: cs.LG
+- Abhinav Dutta 외. *Accuracy is Not All You Need*. [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — 분야: cs.LG
+- Jinuk Kim 외. *GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance*. [arXiv:2505.07004](https://arxiv.org/abs/2505.07004) — 분야: cs.LG
+- Albert Tseng 외. *Model-Preserving Adaptive Rounding*. [arXiv:2505.22988](https://arxiv.org/abs/2505.22988) — 분야: cs.LG, cs.AI
+- Bruce Changlong Xu. *Activation Sensitivity as a Unifying Principle for Post-Training Quantization*. [arXiv:2601.11663](https://arxiv.org/abs/2601.11663) — 분야: cs.LG, cs.AI
+- Uygar Kurt. *Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct*. [arXiv:2601.14277](https://arxiv.org/abs/2601.14277) — 분야: cs.LG
+- Jason Kong 외. *A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models*. [arXiv:2604.13440](https://arxiv.org/abs/2604.13440) — 분야: cs.LG, cs.AI
+
 ## [2026-12-21] 무작위 열 128개는 상위 열 이득의 4분의 1을 냈다 — SALTQ의 2차 모멘트 눈금이 보호에는 거의 말이 없고 학습 할당에는 말이 많은 이유
 
 - **중심**: Jingze Ge 외. *SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning*. [arXiv:2612.24385](https://arxiv.org/abs/2612.24385) — 분야: cs.LG

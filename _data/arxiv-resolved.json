@@ -18396,5 +18396,62 @@
   "categories": [
    "cs.LG"
   ]
+ },
+ "2604.13440": {
+  "title": "A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models",
+  "authors": [
+   "Jason Kong",
+   "Nilesh Prasad Pandey",
+   "Flavio Ponzina",
+   "Tajana Rosing"
+  ],
+  "published": "2026-04-15",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2612.31117": {
+  "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+  "authors": [
+   "Muhammad Ahmad",
+   "Khurram Usman Mazher",
+   "Taimur Ahmad",
+   "Nouman Amir",
+   "Saad Bin Nasir"
+  ],
+  "published": "2026-12-18",
+  "categories": [
+   "cs.AI"
+  ]
+ },
+ "2306.04879": {
+  "title": "Augmenting Hessians with Inter-Layer Dependencies for Mixed-Precision Post-Training Quantization",
+  "authors": [
+   "Clemens JS Schaefer",
+   "Navid Lambert-Shirzad",
+   "Xiaofan Zhang",
+   "Chiachen Chou",
+   "Tom Jablin",
+   "Jian Li",
+   "Elfie Guo",
+   "Caitlin Stanton",
+   "Siddharth Joshi",
+   "Yu Emma Wang"
+  ],
+  "published": "2023-06-08",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2601.14277": {
+  "title": "Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct",
+  "authors": [
+   "Uygar Kurt"
+  ],
+  "published": "2026-01-11",
+  "categories": [
+   "cs.LG"
+  ]
  }
 }

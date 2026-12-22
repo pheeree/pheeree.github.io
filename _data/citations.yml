@@ -1,6 +1,23 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-22-hw-aware-quant-fisher-gauge-comparison-axis:
+  title: "한 텐서 안에서는 0.98, 텐서 사이에서는 −0.49 — 하드웨어 인지 양자화에서 같은 눈금이 비교 축에 따라 맞고 틀리는 자리"
+  central:
+    id: "2612.31117"
+    title: "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator"
+    authors: "Muhammad Ahmad 외"
+    keywords: "cs.AI"
+    url: "https://arxiv.org/abs/2612.31117"
+  referenced:
+    - { id: "2306.04879", title: "Augmenting Hessians with Inter-Layer Dependencies for Mixed-Precision Post-Training Quantization", authors: "Clemens JS Schaefer 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2306.04879" }
+    - { id: "2407.09141", title: "Accuracy is Not All You Need", authors: "Abhinav Dutta 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2407.09141" }
+    - { id: "2505.07004", title: "GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance", authors: "Jinuk Kim 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2505.07004" }
+    - { id: "2505.22988", title: "Model-Preserving Adaptive Rounding", authors: "Albert Tseng 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2505.22988" }
+    - { id: "2601.11663", title: "Activation Sensitivity as a Unifying Principle for Post-Training Quantization", authors: "Bruce Changlong Xu", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2601.11663" }
+    - { id: "2601.14277", title: "Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct", authors: "Uygar Kurt", keywords: "cs.LG", url: "https://arxiv.org/abs/2601.14277" }
+    - { id: "2604.13440", title: "A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models", authors: "Jason Kong 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2604.13440" }
+
 2026-12-21-saltq-second-moment-gauge-random-control:
   title: "무작위 열 128개는 상위 열 이득의 4분의 1을 냈다 — SALTQ의 2차 모멘트 눈금이 보호에는 거의 말이 없고 학습 할당에는 말이 많은 이유"
   central:
