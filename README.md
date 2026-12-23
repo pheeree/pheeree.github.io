@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-23 — [1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기](https://pheeree.github.io/2026/12/23/ptq4sam3d-boundary-tokens-instance-resolution/)
 - 2026-12-22 — [한 텐서 안에서는 0.98, 텐서 사이에서는 −0.49 — 하드웨어 인지 양자화에서 같은 눈금이 비교 축에 따라 맞고 틀리는 자리](https://pheeree.github.io/2026/12/22/hw-aware-quant-fisher-gauge-comparison-axis/)
 - 2026-12-21 — [무작위 열 128개는 상위 열 이득의 4분의 1을 냈다 — SALTQ의 2차 모멘트 눈금이 보호에는 거의 말이 없고 학습 할당에는 말이 많은 이유](https://pheeree.github.io/2026/12/21/saltq-second-moment-gauge-random-control/)
 - 2026-12-20 — [오차 모형은 0.6% 안에서 맞았는데 — OScaR가 토큰 노름 차이에서 2비트 KV 캐시 정확도까지 잰 단계와 건너뛴 단계](https://pheeree.github.io/2026/12/20/oscar-kv-cache-gauge-ladder-skipped-rung/)

@@ -18453,5 +18453,119 @@
   "categories": [
    "cs.LG"
   ]
+ },
+ "2607.02461": {
+  "title": "OrbitQuant: Data-Agnostic Quantization for Image and Video Diffusion Transformers",
+  "authors": [
+   "Donghyun Lee",
+   "Jitesh Chavan",
+   "Duy Nguyen",
+   "Sam Huang",
+   "Liming Jiang",
+   "Priyadarshini Panda",
+   "Timo Mertens",
+   "Saurabh Shukla"
+  ],
+  "published": "2026-07-02",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ]
+ },
+ "2506.11543": {
+  "title": "FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation",
+  "authors": [
+   "Zhuguanyu Wu",
+   "Shihe Wang",
+   "Jiayi Zhang",
+   "Jiaxin Chen",
+   "Yunhong Wang"
+  ],
+  "published": "2025-06-13",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ]
+ },
+ "2602.09883": {
+  "title": "AdaTSQ: Pushing the Pareto Frontier of Diffusion Transformers via Temporal-Sensitivity Quantization",
+  "authors": [
+   "Shaoqiu Zhang",
+   "Zizhong Ding",
+   "Kaicheng Yang",
+   "Junyi Wu",
+   "Xianglong Yan",
+   "Xi Li",
+   "Bingnan Duan",
+   "Jianping Fang",
+   "Yulun Zhang"
+  ],
+  "published": "2026-02-10",
+  "categories": [
+   "cs.CV"
+  ]
+ },
+ "2612.35145": {
+  "title": "PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model",
+  "authors": [
+   "Wenlun Zhang",
+   "Yunshan Zhong",
+   "Zihao Ding",
+   "Zhen Xu",
+   "Xinghao Lu",
+   "Kentaro Yoshioka"
+  ],
+  "published": "2026-12-21",
+  "categories": [
+   "cs.CV",
+   "cs.AR",
+   "cs.LG"
+  ]
+ },
+ "2211.09643": {
+  "title": "CPT-V: A Contrastive Approach to Post-Training Quantization of Vision Transformers",
+  "authors": [
+   "Natalia Frumkin",
+   "Dibakar Gope",
+   "Diana Marculescu"
+  ],
+  "published": "2022-11-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ]
+ },
+ "2605.31124": {
+  "title": "QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer",
+  "authors": [
+   "Zhizhen Pan",
+   "Hesong Wang",
+   "Huan Wang"
+  ],
+  "published": "2026-05-29",
+  "categories": [
+   "cs.CV"
+  ]
+ },
+ "2102.05426": {
+  "title": "BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction",
+  "authors": [
+   "Yuhang Li",
+   "Ruihao Gong",
+   "Xu Tan",
+   "Yang Yang",
+   "Peng Hu",
+   "Qi Zhang",
+   "Fengwei Yu",
+   "Wei Wang",
+   "Shi Gu"
+  ],
+  "published": "2021-02-10",
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ]
  }
 }

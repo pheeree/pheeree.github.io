@@ -1772,3 +1772,17 @@
     각각 어느 해상도로 줄 세우는지 표 21·22·28·30 재계산으로 본다. 비용 눈금(비트 수)의 플랫폼 의존도 함께.
   switch_notice: false
   branch: null  # Q10 ① 문장("무엇과 무엇을 견주는지") 안의 사례 — 기준: 두 대상이 전달 인자를 공유하는가
+- date: 2026-12-23
+  slug: ptq4sam3d-boundary-tokens-instance-resolution
+  source: 2612.35145
+  path: b-focus
+  focus_q: Q10
+  nth: 6
+  purpose: >
+    (a) 12-22·12-21·12-20 글 후보 중 도착한 것은 2407.09141뿐인데 11-22 글에서 이미 중심으로 사용 → 제외.
+    (b) 0건 → (b-focus) 초점 수집분(검색어 quantization error) 1순위 PTQ4SAM3D를 픽. pheeree가 고른 재료 아님.
+    흐름 레이더에 걸린 것 없음.
+    목적: Q10 질문 ①·③ — 어제의 기준(전달 인자 공유)을 한 블록 안의 토큰에 대 보고(균일 재구성 MSE 대 경계 토큰),
+    ADD-S를 93건 계수로 되돌려 절제 표의 해상도를 재며, 실패를 분모에서 빼는 EMD·ICP-Rot의 생존자 평균을 짚는다.
+  switch_notice: false
+  branch: null  # 토큰 수준 전달 인자는 Q10 ①, 실패 제외 분모는 Q10 ③ 문장 안의 사례

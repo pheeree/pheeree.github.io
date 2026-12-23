@@ -6,6 +6,20 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-23] 1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기
+
+- **중심**: Wenlun Zhang 외. *PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model*. [arXiv:2612.35145](https://arxiv.org/abs/2612.35145) — 분야: cs.CV, cs.AR, cs.LG
+- Yuhang Li 외. *BRECQ: Pushing the Limit of Post-Training Quantization by Block Reconstruction*. [arXiv:2102.05426](https://arxiv.org/abs/2102.05426) — 분야: cs.LG, cs.CV
+- Natalia Frumkin 외. *CPT-V: A Contrastive Approach to Post-Training Quantization of Vision Transformers*. [arXiv:2211.09643](https://arxiv.org/abs/2211.09643) — 분야: cs.CV, cs.AI
+- Clemens JS Schaefer 외. *Augmenting Hessians with Inter-Layer Dependencies for Mixed-Precision Post-Training Quantization*. [arXiv:2306.04879](https://arxiv.org/abs/2306.04879) — 분야: cs.LG
+- Abhinav Dutta 외. *Accuracy is Not All You Need*. [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — 분야: cs.LG
+- Jinuk Kim 외. *GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance*. [arXiv:2505.07004](https://arxiv.org/abs/2505.07004) — 분야: cs.LG
+- Zhuguanyu Wu 외. *FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation*. [arXiv:2506.11543](https://arxiv.org/abs/2506.11543) — 분야: cs.CV, cs.AI, cs.LG
+- Shaoqiu Zhang 외. *AdaTSQ: Pushing the Pareto Frontier of Diffusion Transformers via Temporal-Sensitivity Quantization*. [arXiv:2602.09883](https://arxiv.org/abs/2602.09883) — 분야: cs.CV
+- Jason Kong 외. *A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models*. [arXiv:2604.13440](https://arxiv.org/abs/2604.13440) — 분야: cs.LG, cs.AI
+- Zhizhen Pan 외. *QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer*. [arXiv:2605.31124](https://arxiv.org/abs/2605.31124) — 분야: cs.CV
+- Donghyun Lee 외. *OrbitQuant: Data-Agnostic Quantization for Image and Video Diffusion Transformers*. [arXiv:2607.02461](https://arxiv.org/abs/2607.02461) — 분야: cs.CV, cs.AI, cs.LG
+
 ## [2026-12-22] 한 텐서 안에서는 0.98, 텐서 사이에서는 −0.49 — 하드웨어 인지 양자화에서 같은 눈금이 비교 축에 따라 맞고 틀리는 자리
 
 - **중심**: Muhammad Ahmad 외. *Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator*. [arXiv:2612.31117](https://arxiv.org/abs/2612.31117) — 분야: cs.AI
