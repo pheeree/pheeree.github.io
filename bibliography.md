@@ -6,6 +6,16 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-24] 한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭
+
+- **중심**: Zikang Zhu 외. *DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation*. [arXiv:2612.36908](https://arxiv.org/abs/2612.36908) — 분야: cs.LG, cs.AI
+- Yuezhou Hu 외. *Identifying Sensitive Weights via Post-quantization Integral*. [arXiv:2503.01901](https://arxiv.org/abs/2503.01901) — 분야: cs.LG, cs.AI
+- Jinuk Kim 외. *GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance*. [arXiv:2505.07004](https://arxiv.org/abs/2505.07004) — 분야: cs.LG
+- Zhuguanyu Wu 외. *FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation*. [arXiv:2506.11543](https://arxiv.org/abs/2506.11543) — 분야: cs.CV, cs.AI, cs.LG
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Jason Kong 외. *A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models*. [arXiv:2604.13440](https://arxiv.org/abs/2604.13440) — 분야: cs.LG, cs.AI
+- Simla Burcu Harma 외. *MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference*. [arXiv:2607.17733](https://arxiv.org/abs/2607.17733) — 분야: cs.LG, cs.AI
+
 ## [2026-12-23] 1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기
 
 - **중심**: Wenlun Zhang 외. *PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model*. [arXiv:2612.35145](https://arxiv.org/abs/2612.35145) — 분야: cs.CV, cs.AR, cs.LG

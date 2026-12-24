@@ -18567,5 +18567,55 @@
    "cs.LG",
    "cs.CV"
   ]
+ },
+ "2607.17733": {
+  "title": "MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference",
+  "authors": [
+   "Simla Burcu Harma",
+   "Danila Mishin",
+   "Zhengyuan Su",
+   "Ayan Chakraborty",
+   "Elizaveta Kostenok",
+   "Dongho Ha",
+   "Babak Falsafi",
+   "Martin Jaggi",
+   "Yunho Oh",
+   "Amir Yazdanbakhsh"
+  ],
+  "published": "2026-07-20",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2612.36908": {
+  "title": "DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation",
+  "authors": [
+   "Zikang Zhu",
+   "Weikang Meng",
+   "Zheng Zhang"
+  ],
+  "published": "2026-12-22",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
+ },
+ "2503.01901": {
+  "title": "Identifying Sensitive Weights via Post-quantization Integral",
+  "authors": [
+   "Yuezhou Hu",
+   "Weiyu Huang",
+   "Zichen Liang",
+   "Chang Chen",
+   "Jintao Zhang",
+   "Jun Zhu",
+   "Jianfei Chen"
+  ],
+  "published": "2025-02-28",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
  }
 }

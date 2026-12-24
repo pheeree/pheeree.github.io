@@ -1,6 +1,22 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-24-depthquant-observation-depth-comparison-axis:
+  title: "한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭"
+  central:
+    id: "2612.36908"
+    title: "DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation"
+    authors: "Zikang Zhu 외"
+    keywords: "cs.LG, cs.AI"
+    url: "https://arxiv.org/abs/2612.36908"
+  referenced:
+    - { id: "2503.01901", title: "Identifying Sensitive Weights via Post-quantization Integral", authors: "Yuezhou Hu 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2503.01901" }
+    - { id: "2505.07004", title: "GuidedQuant: Large Language Model Quantization via Exploiting End Loss Guidance", authors: "Jinuk Kim 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2505.07004" }
+    - { id: "2506.11543", title: "FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation", authors: "Zhuguanyu Wu 외", keywords: "cs.CV, cs.AI, cs.LG", url: "https://arxiv.org/abs/2506.11543" }
+    - { id: "2602.10144", title: "When LLMs get significantly worse: A statistical approach to detect model degradations", authors: "Jonas Kübler 외", keywords: "stat.ML, cs.AI, cs.LG", url: "https://arxiv.org/abs/2602.10144" }
+    - { id: "2604.13440", title: "A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models", authors: "Jason Kong 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2604.13440" }
+    - { id: "2607.17733", title: "MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference", authors: "Simla Burcu Harma 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2607.17733" }
+
 2026-12-23-ptq4sam3d-boundary-tokens-instance-resolution:
   title: "1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기"
   central:
