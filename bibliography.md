@@ -6,6 +6,17 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-25] 평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모
+
+- **중심**: Asrith Dasari. *SOLM: Self-Organizing Lattice Memory for LLM Agents*. [arXiv:2612.34169](https://arxiv.org/abs/2612.34169) — 분야: cs.CL, cs.AI
+- Parth Sarthi 외. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval*. [arXiv:2401.18059](https://arxiv.org/abs/2401.18059) — 분야: cs.CL, cs.LG
+- Zhonghao Li 외. *TreeHop: Efficient Embedding-Level Query Rewriter*. [arXiv:2504.20114](https://arxiv.org/abs/2504.20114) — 분야: cs.IR, cs.AI, cs.HC, cs.LG
+- Zhuguanyu Wu 외. *FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation*. [arXiv:2506.11543](https://arxiv.org/abs/2506.11543) — 분야: cs.CV, cs.AI, cs.LG
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Yifan Simon Liu 외. *Temporal Order Matters for Agentic Memory: Segment Trees for Long-Horizon Agents*. [arXiv:2606.04555](https://arxiv.org/abs/2606.04555) — 분야: cs.CL, cs.AI
+- Simla Burcu Harma 외. *MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference*. [arXiv:2607.17733](https://arxiv.org/abs/2607.17733) — 분야: cs.LG, cs.AI
+- Christopher J. Chanhnourack. *Auditing Long-Term Memory Evaluation: Repeated Judging, Reader Variation, and Negative Controls*. [arXiv:2609.38021](https://arxiv.org/abs/2609.38021) — 분야: cs.CL, cs.AI, cs.IR
+
 ## [2026-12-24] 한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭
 
 - **중심**: Zikang Zhu 외. *DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation*. [arXiv:2612.36908](https://arxiv.org/abs/2612.36908) — 분야: cs.LG, cs.AI

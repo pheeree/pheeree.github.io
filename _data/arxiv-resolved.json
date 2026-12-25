@@ -18617,5 +18617,61 @@
    "cs.LG",
    "cs.AI"
   ]
+ },
+ "2504.20114": {
+  "title": "TreeHop: Efficient Embedding-Level Query Rewriter",
+  "authors": [
+   "Zhonghao Li",
+   "Kunpeng Zhang",
+   "Jinghuai Ou",
+   "Shuliang Liu",
+   "Xuming Hu"
+  ],
+  "published": "2025-04-28",
+  "categories": [
+   "cs.IR",
+   "cs.AI",
+   "cs.HC",
+   "cs.LG"
+  ]
+ },
+ "2606.04555": {
+  "title": "Temporal Order Matters for Agentic Memory: Segment Trees for Long-Horizon Agents",
+  "authors": [
+   "Yifan Simon Liu",
+   "Liam Gallagher",
+   "Faeze Moradi Kalarde",
+   "Jiazhou Liang",
+   "Armin Toroghi",
+   "Scott Sanner"
+  ],
+  "published": "2026-06-03",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ]
+ },
+ "2609.38021": {
+  "title": "Auditing Long-Term Memory Evaluation: Repeated Judging, Reader Variation, and Negative Controls",
+  "authors": [
+   "Christopher J. Chanhnourack"
+  ],
+  "published": "2026-09-29",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.IR"
+  ]
+ },
+ "2612.34169": {
+  "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
+  "authors": [
+   "Asrith Dasari"
+  ],
+  "published": "2026-12-21",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ]
  }
 }

@@ -1,6 +1,23 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-25-solm-aggregation-dilution-centroid-gauge:
+  title: "평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모"
+  central:
+    id: "2612.34169"
+    title: "SOLM: Self-Organizing Lattice Memory for LLM Agents"
+    authors: "Asrith Dasari"
+    keywords: "cs.CL, cs.AI"
+    url: "https://arxiv.org/abs/2612.34169"
+  referenced:
+    - { id: "2401.18059", title: "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval", authors: "Parth Sarthi 외", keywords: "cs.CL, cs.LG", url: "https://arxiv.org/abs/2401.18059" }
+    - { id: "2504.20114", title: "TreeHop: Efficient Embedding-Level Query Rewriter", authors: "Zhonghao Li 외", keywords: "cs.IR, cs.AI, cs.HC, cs.LG", url: "https://arxiv.org/abs/2504.20114" }
+    - { id: "2506.11543", title: "FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation", authors: "Zhuguanyu Wu 외", keywords: "cs.CV, cs.AI, cs.LG", url: "https://arxiv.org/abs/2506.11543" }
+    - { id: "2602.10144", title: "When LLMs get significantly worse: A statistical approach to detect model degradations", authors: "Jonas Kübler 외", keywords: "stat.ML, cs.AI, cs.LG", url: "https://arxiv.org/abs/2602.10144" }
+    - { id: "2606.04555", title: "Temporal Order Matters for Agentic Memory: Segment Trees for Long-Horizon Agents", authors: "Yifan Simon Liu 외", keywords: "cs.CL, cs.AI", url: "https://arxiv.org/abs/2606.04555" }
+    - { id: "2607.17733", title: "MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference", authors: "Simla Burcu Harma 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2607.17733" }
+    - { id: "2609.38021", title: "Auditing Long-Term Memory Evaluation: Repeated Judging, Reader Variation, and Negative Controls", authors: "Christopher J. Chanhnourack", keywords: "cs.CL, cs.AI, cs.IR", url: "https://arxiv.org/abs/2609.38021" }
+
 2026-12-24-depthquant-observation-depth-comparison-axis:
   title: "한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭"
   central:

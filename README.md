@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-25 — [평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모](https://pheeree.github.io/2026/12/25/solm-aggregation-dilution-centroid-gauge/)
 - 2026-12-24 — [한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭](https://pheeree.github.io/2026/12/24/depthquant-observation-depth-comparison-axis/)
 - 2026-12-23 — [1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기](https://pheeree.github.io/2026/12/23/ptq4sam3d-boundary-tokens-instance-resolution/)
 - 2026-12-22 — [한 텐서 안에서는 0.98, 텐서 사이에서는 −0.49 — 하드웨어 인지 양자화에서 같은 눈금이 비교 축에 따라 맞고 틀리는 자리](https://pheeree.github.io/2026/12/22/hw-aware-quant-fisher-gauge-comparison-axis/)
