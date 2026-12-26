@@ -1,6 +1,26 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-26-macrofit-weight-output-gauge-split-resolution:
+  title: "같은 0.21 dB에 네 개의 점수 — MacroFit에서 가중치 눈금과 출력 눈금이 부호까지 엇갈리는 조건과, 네 보정 분할이 보여 주는 하류 평균의 해상도"
+  central:
+    id: "2612.40738"
+    title: "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization"
+    authors: "Lin Zhao 외"
+    keywords: "cs.LG"
+    url: "https://arxiv.org/abs/2612.40738"
+  referenced:
+    - { id: "2103.03098", title: "Accounting for Variance in Machine Learning Benchmarks", authors: "Xavier Bouthillier 외", keywords: "cs.LG, stat.ML", url: "https://arxiv.org/abs/2103.03098" }
+    - { id: "2405.20835", title: "Outliers and Calibration Sets have Diminishing Effect on Quantization of Modern LLMs", authors: "Davide Paglieri 외", keywords: "cs.LG, cs.AI, cs.CL", url: "https://arxiv.org/abs/2405.20835" }
+    - { id: "2406.10229", title: "Quantifying Variance in Evaluation Benchmarks", authors: "Lovish Madaan 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2406.10229" }
+    - { id: "2602.10144", title: "When LLMs get significantly worse: A statistical approach to detect model degradations", authors: "Jonas Kübler 외", keywords: "stat.ML, cs.AI, cs.LG", url: "https://arxiv.org/abs/2602.10144" }
+    - { id: "2603.08713", title: "Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction", authors: "Jatin Chhugani 외", keywords: "cs.AR, cs.AI, cs.LG, cs.PF", url: "https://arxiv.org/abs/2603.08713" }
+    - { id: "2607.17733", title: "MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference", authors: "Simla Burcu Harma 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2607.17733" }
+    - { id: "2608.28113", title: "H-Scale: Hessian-Guided Scale Refinement for NVFP4 Sub-Byte LLM Inference", authors: "Hao Yu 외", keywords: "cs.CL", url: "https://arxiv.org/abs/2608.28113" }
+    - { id: "2609.26173", title: "Component Type, Not Reconstruction Error, Predicts Attention Quantization Sensitivity", authors: "Kasun Dewage 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2609.26173" }
+    - { id: "2611.11079", title: "When Calibration Data Matter in Sub-4-Bit Language Model Quantization", authors: "Yehong Jiang 외", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2611.11079" }
+    - { id: "2611.16426", title: "SoScale: Second-Order Scale Search for FP4 Quantization", authors: "Pengxiang Zhao 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2611.16426" }
+
 2026-12-25-solm-aggregation-dilution-centroid-gauge:
   title: "평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모"
   central:

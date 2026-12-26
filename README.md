@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-26 — [같은 0.21 dB에 네 개의 점수 — MacroFit에서 가중치 눈금과 출력 눈금이 부호까지 엇갈리는 조건과, 네 보정 분할이 보여 주는 하류 평균의 해상도](https://pheeree.github.io/2026/12/26/macrofit-weight-output-gauge-split-resolution/)
 - 2026-12-25 — [평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모](https://pheeree.github.io/2026/12/25/solm-aggregation-dilution-centroid-gauge/)
 - 2026-12-24 — [한 층 너머에서 재면 맞고 끝까지 재면 반반 — DepthQuant에서 국소 오차가 비트 할당엔 틀리고 범위 고르기엔 맞는 이유, 그리고 여섯 과제 평균의 눈금 폭](https://pheeree.github.io/2026/12/24/depthquant-observation-depth-comparison-axis/)
 - 2026-12-23 — [1건이 1.08%p인 표 — PTQ4SAM3D에서 균일한 재구성 오차가 경계 토큰을 못 가리는 이유와, ADD-S 93건이 가를 수 있는 차이의 크기](https://pheeree.github.io/2026/12/23/ptq4sam3d-boundary-tokens-instance-resolution/)

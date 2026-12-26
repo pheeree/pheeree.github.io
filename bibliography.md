@@ -6,6 +6,20 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-26] 같은 0.21 dB에 네 개의 점수 — MacroFit에서 가중치 눈금과 출력 눈금이 부호까지 엇갈리는 조건과, 네 보정 분할이 보여 주는 하류 평균의 해상도
+
+- **중심**: Lin Zhao 외. *MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization*. [arXiv:2612.40738](https://arxiv.org/abs/2612.40738) — 분야: cs.LG
+- Xavier Bouthillier 외. *Accounting for Variance in Machine Learning Benchmarks*. [arXiv:2103.03098](https://arxiv.org/abs/2103.03098) — 분야: cs.LG, stat.ML
+- Davide Paglieri 외. *Outliers and Calibration Sets have Diminishing Effect on Quantization of Modern LLMs*. [arXiv:2405.20835](https://arxiv.org/abs/2405.20835) — 분야: cs.LG, cs.AI, cs.CL
+- Lovish Madaan 외. *Quantifying Variance in Evaluation Benchmarks*. [arXiv:2406.10229](https://arxiv.org/abs/2406.10229) — 분야: cs.LG, cs.AI
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Jatin Chhugani 외. *Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction*. [arXiv:2603.08713](https://arxiv.org/abs/2603.08713) — 분야: cs.AR, cs.AI, cs.LG, cs.PF
+- Simla Burcu Harma 외. *MXSens: Sensitivity-Aware Mixed-Precision Quantization for Efficient LLM Inference*. [arXiv:2607.17733](https://arxiv.org/abs/2607.17733) — 분야: cs.LG, cs.AI
+- Hao Yu 외. *H-Scale: Hessian-Guided Scale Refinement for NVFP4 Sub-Byte LLM Inference*. [arXiv:2608.28113](https://arxiv.org/abs/2608.28113) — 분야: cs.CL
+- Kasun Dewage 외. *Component Type, Not Reconstruction Error, Predicts Attention Quantization Sensitivity*. [arXiv:2609.26173](https://arxiv.org/abs/2609.26173) — 분야: cs.LG
+- Yehong Jiang 외. *When Calibration Data Matter in Sub-4-Bit Language Model Quantization*. [arXiv:2611.11079](https://arxiv.org/abs/2611.11079) — 분야: cs.LG, cs.CL
+- Pengxiang Zhao 외. *SoScale: Second-Order Scale Search for FP4 Quantization*. [arXiv:2611.16426](https://arxiv.org/abs/2611.16426) — 분야: cs.LG, cs.AI
+
 ## [2026-12-25] 평균 속 정답의 몫은 1/n — SOLM에서 센트로이드 코사인이 묻힌 기억을 못 보는 조건과, 470문항 표의 칸마다 다른 분모
 
 - **중심**: Asrith Dasari. *SOLM: Self-Organizing Lattice Memory for LLM Agents*. [arXiv:2612.34169](https://arxiv.org/abs/2612.34169) — 분야: cs.CL, cs.AI
