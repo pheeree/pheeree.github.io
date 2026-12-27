@@ -18786,5 +18786,116 @@
   "categories": [
    "cs.LG"
   ]
+ },
+ "2609.05461": {
+  "title": "Do Latent World Models Really Select the Right Actions?",
+  "authors": [
+   "Zhengshu Zhang",
+   "Zhiyuan Li"
+  ],
+  "published": "2026-08-12",
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "cs.RO"
+  ]
+ },
+ "2002.04523": {
+  "title": "Objective Mismatch in Model-based Reinforcement Learning",
+  "authors": [
+   "Nathan Lambert",
+   "Brandon Amos",
+   "Omry Yadan",
+   "Roberto Calandra"
+  ],
+  "published": "2020-02-11",
+  "categories": [
+   "cs.LG",
+   "cs.RO",
+   "stat.ML"
+  ]
+ },
+ "2603.11021": {
+  "title": "Leech Lattice Vector Quantization for Efficient LLM Compression",
+  "authors": [
+   "Tycho F. A. van der Ouderaa",
+   "Mart van Baalen",
+   "Paul Whatmough",
+   "Markus Nagel"
+  ],
+  "published": "2026-03-11",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2612.29741": {
+  "title": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ",
+  "authors": [
+   "Pier-Jean Malandrino"
+  ],
+  "published": "2026-12-17",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2611.28919": {
+  "title": "When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning",
+  "authors": [
+   "Chan Aristella Lu",
+   "Arya Fayyazi",
+   "Junil Yeo",
+   "Jin Lu",
+   "Kyu Hyung Lee",
+   "Mehdi Kamal",
+   "Massoud Pedram"
+  ],
+  "published": "2026-11-21",
+  "categories": [
+   "cs.AI"
+  ]
+ },
+ "2611.27639": {
+  "title": "SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning",
+  "authors": [
+   "Anqi Li",
+   "Kai Liu",
+   "Linghe Kong",
+   "Yulun Zhang"
+  ],
+  "published": "2026-11-20",
+  "categories": [
+   "cs.RO",
+   "cs.CV"
+  ]
+ },
+ "2611.40265": {
+  "title": "Rethinking Planning Recovery in Quantized Latent World Models",
+  "authors": [
+   "Chunzheng Li",
+   "Jin Wang",
+   "Siao Liu",
+   "Zesheng Jia",
+   "Daqi Liu",
+   "Dongchun Ren",
+   "Jianping Wang"
+  ],
+  "published": "2026-11-30",
+  "categories": [
+   "cs.RO"
+  ]
+ },
+ "2611.21882": {
+  "title": "WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models",
+  "authors": [
+   "William Hammer",
+   "Andrew Heuer",
+   "Nikhil Krishna",
+   "Matthew Grenier",
+   "Ramtin Zand"
+  ],
+  "published": "2026-11-16",
+  "categories": [
+   "cs.LG"
+  ]
  }
 }

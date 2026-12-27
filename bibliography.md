@@ -6,6 +6,19 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-27] 오차는 2.4배 줄고 성공률은 1점 — 2비트 월드 모델에서 잠재 오차가 부호 방식의 순서는 맞히고 보정의 이득은 몇 배로 크게 예측한 서른 번의 실행
+
+- **중심**: Pier-Jean Malandrino. *A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ*. [arXiv:2612.29741](https://arxiv.org/abs/2612.29741) — 분야: cs.LG
+- Nathan Lambert 외. *Objective Mismatch in Model-based Reinforcement Learning*. [arXiv:2002.04523](https://arxiv.org/abs/2002.04523) — 분야: cs.LG, cs.RO, stat.ML
+- Jonas Kübler 외. *When LLMs get significantly worse: A statistical approach to detect model degradations*. [arXiv:2602.10144](https://arxiv.org/abs/2602.10144) — 분야: stat.ML, cs.AI, cs.LG
+- Tycho F. A. van der Ouderaa 외. *Leech Lattice Vector Quantization for Efficient LLM Compression*. [arXiv:2603.11021](https://arxiv.org/abs/2603.11021) — 분야: cs.LG
+- Zhengshu Zhang, Zhiyuan Li. *Do Latent World Models Really Select the Right Actions?*. [arXiv:2609.05461](https://arxiv.org/abs/2609.05461) — 분야: cs.AI, cs.LG, cs.RO
+- Kasun Dewage 외. *Component Type, Not Reconstruction Error, Predicts Attention Quantization Sensitivity*. [arXiv:2609.26173](https://arxiv.org/abs/2609.26173) — 분야: cs.LG
+- William Hammer 외. *WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models*. [arXiv:2611.21882](https://arxiv.org/abs/2611.21882) — 분야: cs.LG
+- Anqi Li 외. *SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning*. [arXiv:2611.27639](https://arxiv.org/abs/2611.27639) — 분야: cs.RO, cs.CV
+- Chan Aristella Lu 외. *When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning*. [arXiv:2611.28919](https://arxiv.org/abs/2611.28919) — 분야: cs.AI
+- Chunzheng Li 외. *Rethinking Planning Recovery in Quantized Latent World Models*. [arXiv:2611.40265](https://arxiv.org/abs/2611.40265) — 분야: cs.RO
+
 ## [2026-12-26] 같은 0.21 dB에 네 개의 점수 — MacroFit에서 가중치 눈금과 출력 눈금이 부호까지 엇갈리는 조건과, 네 보정 분할이 보여 주는 하류 평균의 해상도
 
 - **중심**: Lin Zhao 외. *MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization*. [arXiv:2612.40738](https://arxiv.org/abs/2612.40738) — 분야: cs.LG
