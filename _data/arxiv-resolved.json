@@ -18897,5 +18897,116 @@
   "categories": [
    "cs.LG"
   ]
+ },
+ "2608.25230": {
+  "title": "Trust the Mass: Forced Weights in KV-Cache Eviction",
+  "authors": [
+   "Jack Shi",
+   "Jerry Gu"
+  ],
+  "published": "2026-08-25",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2608.21541": {
+  "title": "Beyond Sparse Weights: When Is Attention Compressible?",
+  "authors": [
+   "Chiwun Yang",
+   "Xiaoyu Li"
+  ],
+  "published": "2026-08-21",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2606.01563": {
+  "title": "MomentKV: Closing the Directional Gap in KV Cache Eviction for Long-Context Inference",
+  "authors": [
+   "Yu Li",
+   "Binxu Li",
+   "Tian Lan"
+  ],
+  "published": "2026-06-01",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2606.31519": {
+  "title": "RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference",
+  "authors": [
+   "Wenhao Li",
+   "Jinhao Dong",
+   "Hailin Zhang",
+   "Wenhang Shi",
+   "Wei Lu",
+   "Xiaoyong Du"
+  ],
+  "published": "2026-06-30",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2605.20868": {
+  "title": "Runtime-Certified Bounded-Error Quantized Attention",
+  "authors": [
+   "Dean Calver"
+  ],
+  "published": "2026-05-20",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "eess.SY"
+  ]
+ },
+ "2612.23910": {
+  "title": "Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention",
+  "authors": [
+   "Junjie Luo",
+   "Zixuan Gao",
+   "Wenhao Tang",
+   "Yutong He",
+   "Sizhe Li",
+   "Tianyu Ma",
+   "Qing Yang"
+  ],
+  "published": "2026-12-15",
+  "categories": [
+   "cs.CR",
+   "cs.CL"
+  ]
+ },
+ "2609.33334": {
+  "title": "When to Evict, Not What to Keep: Draft-Guided Eviction for Training-Free KV-Cache Compression",
+  "authors": [
+   "Haeyong Kang",
+   "Chang D. Yoo"
+  ],
+  "published": "2026-09-27",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2510.05688": {
+  "title": "vAttention: Verified Sparse Attention",
+  "authors": [
+   "Aditya Desai",
+   "Kumar Krishna Agrawal",
+   "Shuo Yang",
+   "Alejandro Cuadron",
+   "Luis Gaspar Schroeder",
+   "Matei Zaharia",
+   "Joseph E. Gonzalez",
+   "Ion Stoica"
+  ],
+  "published": "2025-10-07",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
  }
 }

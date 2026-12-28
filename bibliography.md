@@ -6,6 +6,19 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-28] 여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현
+
+- **중심**: Junjie Luo 외. *Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention*. [arXiv:2612.23910](https://arxiv.org/abs/2612.23910) — 분야: cs.CR, cs.CL
+- Aditya Desai 외. *vAttention: Verified Sparse Attention*. [arXiv:2510.05688](https://arxiv.org/abs/2510.05688) — 분야: cs.LG, cs.AI
+- Dean Calver. *Runtime-Certified Bounded-Error Quantized Attention*. [arXiv:2605.20868](https://arxiv.org/abs/2605.20868) — 분야: cs.LG, cs.AI, eess.SY
+- Yu Li 외. *MomentKV: Closing the Directional Gap in KV Cache Eviction for Long-Context Inference*. [arXiv:2606.01563](https://arxiv.org/abs/2606.01563) — 분야: cs.LG
+- Wenhao Li 외. *RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference*. [arXiv:2606.31519](https://arxiv.org/abs/2606.31519) — 분야: cs.LG, cs.CL
+- Chiwun Yang, Xiaoyu Li. *Beyond Sparse Weights: When Is Attention Compressible?*. [arXiv:2608.21541](https://arxiv.org/abs/2608.21541) — 분야: cs.LG, cs.CL
+- Jack Shi, Jerry Gu. *Trust the Mass: Forced Weights in KV-Cache Eviction*. [arXiv:2608.25230](https://arxiv.org/abs/2608.25230) — 분야: cs.LG, cs.CL
+- Kasun Dewage 외. *Component Type, Not Reconstruction Error, Predicts Attention Quantization Sensitivity*. [arXiv:2609.26173](https://arxiv.org/abs/2609.26173) — 분야: cs.LG
+- Haeyong Kang, Chang D. Yoo. *When to Evict, Not What to Keep: Draft-Guided Eviction for Training-Free KV-Cache Compression*. [arXiv:2609.33334](https://arxiv.org/abs/2609.33334) — 분야: cs.LG, cs.CL
+- Chan Aristella Lu 외. *When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning*. [arXiv:2611.28919](https://arxiv.org/abs/2611.28919) — 분야: cs.AI
+
 ## [2026-12-27] 오차는 2.4배 줄고 성공률은 1점 — 2비트 월드 모델에서 잠재 오차가 부호 방식의 순서는 맞히고 보정의 이득은 몇 배로 크게 예측한 서른 번의 실행
 
 - **중심**: Pier-Jean Malandrino. *A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ*. [arXiv:2612.29741](https://arxiv.org/abs/2612.29741) — 분야: cs.LG

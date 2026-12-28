@@ -1,6 +1,25 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-28-penumbra-mass-certificate-check-resolution:
+  title: "여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현"
+  central:
+    id: "2612.23910"
+    title: "Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention"
+    authors: "Junjie Luo 외"
+    keywords: "cs.CR, cs.CL"
+    url: "https://arxiv.org/abs/2612.23910"
+  referenced:
+    - { id: "2510.05688", title: "vAttention: Verified Sparse Attention", authors: "Aditya Desai 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2510.05688" }
+    - { id: "2605.20868", title: "Runtime-Certified Bounded-Error Quantized Attention", authors: "Dean Calver", keywords: "cs.LG, cs.AI, eess.SY", url: "https://arxiv.org/abs/2605.20868" }
+    - { id: "2606.01563", title: "MomentKV: Closing the Directional Gap in KV Cache Eviction for Long-Context Inference", authors: "Yu Li 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2606.01563" }
+    - { id: "2606.31519", title: "RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference", authors: "Wenhao Li 외", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2606.31519" }
+    - { id: "2608.21541", title: "Beyond Sparse Weights: When Is Attention Compressible?", authors: "Chiwun Yang, Xiaoyu Li", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2608.21541" }
+    - { id: "2608.25230", title: "Trust the Mass: Forced Weights in KV-Cache Eviction", authors: "Jack Shi, Jerry Gu", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2608.25230" }
+    - { id: "2609.26173", title: "Component Type, Not Reconstruction Error, Predicts Attention Quantization Sensitivity", authors: "Kasun Dewage 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2609.26173" }
+    - { id: "2609.33334", title: "When to Evict, Not What to Keep: Draft-Guided Eviction for Training-Free KV-Cache Compression", authors: "Haeyong Kang, Chang D. Yoo", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2609.33334" }
+    - { id: "2611.28919", title: "When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning", authors: "Chan Aristella Lu 외", keywords: "cs.AI", url: "https://arxiv.org/abs/2611.28919" }
+
 2026-12-27-leech-world-model-between-within-arm-gauge:
   title: "오차는 2.4배 줄고 성공률은 1점 — 2비트 월드 모델에서 잠재 오차가 부호 방식의 순서는 맞히고 보정의 이득은 몇 배로 크게 예측한 서른 번의 실행"
   central:
