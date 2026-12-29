@@ -1,6 +1,24 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-29-trecq-dm-transition-risk-cross-term-gauge:
+  title: "부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS"
+  central:
+    id: "2612.23758"
+    title: "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models"
+    authors: "Zhouyi Qian 외"
+    keywords: "cs.CV, cs.LG"
+    url: "https://arxiv.org/abs/2612.23758"
+  referenced:
+    - { id: "1911.07023", title: "Effectively Unbiased FID and Inception Score and where to find them", authors: "Min Jin Chong, David Forsyth", keywords: "cs.CV, cs.LG", url: "https://arxiv.org/abs/1911.07023" }
+    - { id: "2401.04585", title: "EDA-DM: Enhanced Distribution Alignment for Post-Training Quantization of Diffusion Models", authors: "Xuewen Liu 외", keywords: "cs.CV, cs.LG", url: "https://arxiv.org/abs/2401.04585" }
+    - { id: "2504.09629", title: "Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization", authors: "Yamato Arai, Yuma Ichikawa", keywords: "cs.LG, stat.AP, stat.ME, stat.ML", url: "https://arxiv.org/abs/2504.09629" }
+    - { id: "2505.24799", title: "Beyond Pretty Pictures: Combined Single- and Multi-Image Super-resolution for Sentinel-2 Images", authors: "Aditya Retnanto 외", keywords: "eess.IV, cs.CV", url: "https://arxiv.org/abs/2505.24799" }
+    - { id: "2508.12094", title: "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion", authors: "Songwei Liu 외", keywords: "cs.CV", url: "https://arxiv.org/abs/2508.12094" }
+    - { id: "2603.18095", title: "Q-Drift: Quantization-Aware Drift Correction for Diffusion Model Sampling", authors: "Sooyoung Ryu 외", keywords: "cs.CV, cs.LG", url: "https://arxiv.org/abs/2603.18095" }
+    - { id: "2605.20868", title: "Runtime-Certified Bounded-Error Quantized Attention", authors: "Dean Calver", keywords: "cs.LG, cs.AI, eess.SY", url: "https://arxiv.org/abs/2605.20868" }
+    - { id: "2608.21541", title: "Beyond Sparse Weights: When Is Attention Compressible?", authors: "Chiwun Yang, Xiaoyu Li", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2608.21541" }
+
 2026-12-28-penumbra-mass-certificate-check-resolution:
   title: "여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현"
   central:

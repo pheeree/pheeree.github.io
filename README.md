@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-29 — [부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS](https://pheeree.github.io/2026/12/29/trecq-dm-transition-risk-cross-term-gauge/)
 - 2026-12-28 — [여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현](https://pheeree.github.io/2026/12/28/penumbra-mass-certificate-check-resolution/)
 - 2026-12-27 — [오차는 2.4배 줄고 성공률은 1점 — 2비트 월드 모델에서 잠재 오차가 부호 방식의 순서는 맞히고 보정의 이득은 몇 배로 크게 예측한 서른 번의 실행](https://pheeree.github.io/2026/12/27/leech-world-model-between-within-arm-gauge/)
 - 2026-12-26 — [같은 0.21 dB에 네 개의 점수 — MacroFit에서 가중치 눈금과 출력 눈금이 부호까지 엇갈리는 조건과, 네 보정 분할이 보여 주는 하류 평균의 해상도](https://pheeree.github.io/2026/12/26/macrofit-weight-output-gauge-split-resolution/)

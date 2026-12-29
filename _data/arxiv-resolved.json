@@ -19008,5 +19008,96 @@
    "cs.LG",
    "cs.AI"
   ]
+ },
+ "2612.23758": {
+  "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+  "authors": [
+   "Zhouyi Qian",
+   "Dazhi Zhang",
+   "Junqi Gao",
+   "Yuanxun Xu",
+   "Yao Li",
+   "Zhichang Guo"
+  ],
+  "published": "2026-12-15",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ]
+ },
+ "2505.24799": {
+  "title": "Beyond Pretty Pictures: Combined Single- and Multi-Image Super-resolution for Sentinel-2 Images",
+  "authors": [
+   "Aditya Retnanto",
+   "Son Le",
+   "Sebastian Mueller",
+   "Armin Leitner",
+   "Michael Riffler",
+   "Konrad Schindler",
+   "Yohan Iddawela"
+  ],
+  "published": "2025-05-30",
+  "categories": [
+   "eess.IV",
+   "cs.CV"
+  ]
+ },
+ "1911.07023": {
+  "title": "Effectively Unbiased FID and Inception Score and where to find them",
+  "authors": [
+   "Min Jin Chong",
+   "David Forsyth"
+  ],
+  "published": "2019-11-16",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ]
+ },
+ "2401.04585": {
+  "title": "EDA-DM: Enhanced Distribution Alignment for Post-Training Quantization of Diffusion Models",
+  "authors": [
+   "Xuewen Liu",
+   "Zhikai Li",
+   "Junrui Xiao",
+   "Mengjuan Chen",
+   "Jianquan Li",
+   "Qingyi Gu"
+  ],
+  "published": "2024-01-09",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ]
+ },
+ "2504.09629": {
+  "title": "Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization",
+  "authors": [
+   "Yamato Arai",
+   "Yuma Ichikawa"
+  ],
+  "published": "2025-04-13",
+  "categories": [
+   "cs.LG",
+   "stat.AP",
+   "stat.ME",
+   "stat.ML"
+  ]
+ },
+ "2508.12094": {
+  "title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion",
+  "authors": [
+   "Songwei Liu",
+   "Chao Zeng",
+   "Chenqian Yan",
+   "Xurui Peng",
+   "Xing Wang",
+   "Fangmin Chen",
+   "Xing Mei"
+  ],
+  "published": "2025-08-16",
+  "categories": [
+   "cs.CV"
+  ]
  }
 }

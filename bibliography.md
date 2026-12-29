@@ -6,6 +6,18 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-29] 부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS
+
+- **중심**: Zhouyi Qian 외. *Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models*. [arXiv:2612.23758](https://arxiv.org/abs/2612.23758) — 분야: cs.CV, cs.LG
+- Min Jin Chong, David Forsyth. *Effectively Unbiased FID and Inception Score and where to find them*. [arXiv:1911.07023](https://arxiv.org/abs/1911.07023) — 분야: cs.CV, cs.LG
+- Xuewen Liu 외. *EDA-DM: Enhanced Distribution Alignment for Post-Training Quantization of Diffusion Models*. [arXiv:2401.04585](https://arxiv.org/abs/2401.04585) — 분야: cs.CV, cs.LG
+- Yamato Arai, Yuma Ichikawa. *Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization*. [arXiv:2504.09629](https://arxiv.org/abs/2504.09629) — 분야: cs.LG, stat.AP, stat.ME, stat.ML
+- Aditya Retnanto 외. *Beyond Pretty Pictures: Combined Single- and Multi-Image Super-resolution for Sentinel-2 Images*. [arXiv:2505.24799](https://arxiv.org/abs/2505.24799) — 분야: eess.IV, cs.CV
+- Songwei Liu 외. *Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion*. [arXiv:2508.12094](https://arxiv.org/abs/2508.12094) — 분야: cs.CV
+- Sooyoung Ryu 외. *Q-Drift: Quantization-Aware Drift Correction for Diffusion Model Sampling*. [arXiv:2603.18095](https://arxiv.org/abs/2603.18095) — 분야: cs.CV, cs.LG
+- Dean Calver. *Runtime-Certified Bounded-Error Quantized Attention*. [arXiv:2605.20868](https://arxiv.org/abs/2605.20868) — 분야: cs.LG, cs.AI, eess.SY
+- Chiwun Yang, Xiaoyu Li. *Beyond Sparse Weights: When Is Attention Compressible?*. [arXiv:2608.21541](https://arxiv.org/abs/2608.21541) — 분야: cs.LG, cs.CL
+
 ## [2026-12-28] 여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현
 
 - **중심**: Junjie Luo 외. *Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention*. [arXiv:2612.23910](https://arxiv.org/abs/2612.23910) — 분야: cs.CR, cs.CL
