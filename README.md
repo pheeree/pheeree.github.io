@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2026-12-30 — [칸 하나로는 1배, 아홉 칸을 모으면 8대 1 — QUESO의 보정 이득을 시험 집합의 해상도에 대 보면, 그리고 '4비트에 2점 안쪽'이라는 동등 주장이 재는 것](https://pheeree.github.io/2026/12/30/queso-recovery-test-set-resolution/)
 - 2026-12-29 — [부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS](https://pheeree.github.io/2026/12/29/trecq-dm-transition-risk-cross-term-gauge/)
 - 2026-12-28 — [여유를 10분의 1로 줄여도 위반은 0건 — PENUMBRA의 어텐션 질량 인증서가 보증하는 양과, 327만 행 검사가 구별하지 못하는 구현](https://pheeree.github.io/2026/12/28/penumbra-mass-certificate-check-resolution/)
 - 2026-12-27 — [오차는 2.4배 줄고 성공률은 1점 — 2비트 월드 모델에서 잠재 오차가 부호 방식의 순서는 맞히고 보정의 이득은 몇 배로 크게 예측한 서른 번의 실행](https://pheeree.github.io/2026/12/27/leech-world-model-between-within-arm-gauge/)

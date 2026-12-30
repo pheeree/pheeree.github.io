@@ -19099,5 +19099,63 @@
   "categories": [
    "cs.CV"
   ]
+ },
+ "2606.11244": {
+  "title": "SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving",
+  "authors": [
+   "Hongyuan Liu",
+   "Yawei Li",
+   "Zhiqiang Que",
+   "Qinli Yang",
+   "Junming Shao",
+   "Guosheng Hu"
+  ],
+  "published": "2026-06-04",
+  "categories": [
+   "cs.AR",
+   "cs.AI"
+  ]
+ },
+ "2412.20185": {
+  "title": "DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization",
+  "authors": [
+   "Yeonhong Park",
+   "Jake Hyun",
+   "Hojoon Kim",
+   "Jae W. Lee"
+  ],
+  "published": "2024-12-28",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2612.44512": {
+  "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+  "authors": [
+   "Seong Hoon Seo",
+   "Donghyun Lee",
+   "Geonha Lee",
+   "Hojoon Kim",
+   "Yeonhong Park",
+   "Jae W. Lee"
+  ],
+  "published": "2026-12-28",
+  "categories": [
+   "cs.LG",
+   "cs.AR"
+  ]
+ },
+ "2512.21326": {
+  "title": "Measuring all the noises of LLM Evals",
+  "authors": [
+   "Sida I. Wang"
+  ],
+  "published": "2025-12-24",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL",
+   "stat.ML"
+  ]
  }
 }

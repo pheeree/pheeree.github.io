@@ -6,6 +6,19 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-30] 칸 하나로는 1배, 아홉 칸을 모으면 8대 1 — QUESO의 보정 이득을 시험 집합의 해상도에 대 보면, 그리고 '4비트에 2점 안쪽'이라는 동등 주장이 재는 것
+
+- **중심**: Seong Hoon Seo 외. *QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference*. [arXiv:2612.44512](https://arxiv.org/abs/2612.44512) — 분야: cs.LG, cs.AR
+- Abhinav Dutta 외. *Accuracy is Not All You Need*. [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — 분야: cs.LG
+- Evan Miller. *Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations*. [arXiv:2411.00640](https://arxiv.org/abs/2411.00640) — 분야: stat.AP, cs.CL
+- Yeonhong Park 외. *DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization*. [arXiv:2412.20185](https://arxiv.org/abs/2412.20185) — 분야: cs.LG
+- Yamato Arai, Yuma Ichikawa. *Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization*. [arXiv:2504.09629](https://arxiv.org/abs/2504.09629) — 분야: cs.LG, stat.AP, stat.ME, stat.ML
+- Aditya Retnanto 외. *Beyond Pretty Pictures: Combined Single- and Multi-Image Super-resolution for Sentinel-2 Images*. [arXiv:2505.24799](https://arxiv.org/abs/2505.24799) — 분야: eess.IV, cs.CV
+- Songwei Liu 외. *Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion*. [arXiv:2508.12094](https://arxiv.org/abs/2508.12094) — 분야: cs.CV
+- Sida I. Wang. *Measuring all the noises of LLM Evals*. [arXiv:2512.21326](https://arxiv.org/abs/2512.21326) — 분야: cs.LG, cs.AI, cs.CL, stat.ML
+- Sooyoung Ryu 외. *Q-Drift: Quantization-Aware Drift Correction for Diffusion Model Sampling*. [arXiv:2603.18095](https://arxiv.org/abs/2603.18095) — 분야: cs.CV, cs.LG
+- Hongyuan Liu 외. *SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving*. [arXiv:2606.11244](https://arxiv.org/abs/2606.11244) — 분야: cs.AR, cs.AI
+
 ## [2026-12-29] 부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS
 
 - **중심**: Zhouyi Qian 외. *Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models*. [arXiv:2612.23758](https://arxiv.org/abs/2612.23758) — 분야: cs.CV, cs.LG
