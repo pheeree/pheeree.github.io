@@ -6,6 +6,19 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2026-12-31] 바뀌는 답은 0%, 어긋난 답은 1.99% — RoPE 키 양자화 오차의 주파수를 미리 계산한 논문에서, 격자를 돌려 없앤 신호와 남은 손상, 그리고 AUC 0.94가 답하는 물음
+
+- **중심**: Zhenyu Feng. *Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance*. [arXiv:2612.27635](https://arxiv.org/abs/2612.27635) — 분야: cs.CL
+- János Kramár 외. *AtP*: An efficient and scalable method for localizing LLM behaviour to components*. [arXiv:2403.00745](https://arxiv.org/abs/2403.00745) — 분야: cs.LG, cs.CL
+- Abhinav Dutta 외. *Accuracy is Not All You Need*. [arXiv:2407.09141](https://arxiv.org/abs/2407.09141) — 분야: cs.LG
+- Yeonhong Park 외. *DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization*. [arXiv:2412.20185](https://arxiv.org/abs/2412.20185) — 분야: cs.LG
+- Sida I. Wang. *Measuring all the noises of LLM Evals*. [arXiv:2512.21326](https://arxiv.org/abs/2512.21326) — 분야: cs.LG, cs.AI, cs.CL, stat.ML
+- Hongyuan Liu 외. *SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving*. [arXiv:2606.11244](https://arxiv.org/abs/2606.11244) — 분야: cs.AR, cs.AI
+- Xingyu Zhu 외. *Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression*. [arXiv:2609.36322](https://arxiv.org/abs/2609.36322) — 분야: cs.LG, cs.AI
+- Dezhen Lu 외. *Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn*. [arXiv:2610.41825](https://arxiv.org/abs/2610.41825) — 분야: cs.DC
+- Junyi Luo 외. *CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache*. [arXiv:2611.26857](https://arxiv.org/abs/2611.26857) — 분야: cs.AR
+- Shrey Shah, Rohith Kukkala. *Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error*. [arXiv:2612.03029](https://arxiv.org/abs/2612.03029) — 분야: cs.LG
+
 ## [2026-12-30] 칸 하나로는 1배, 아홉 칸을 모으면 8대 1 — QUESO의 보정 이득을 시험 집합의 해상도에 대 보면, 그리고 '4비트에 2점 안쪽'이라는 동등 주장이 재는 것
 
 - **중심**: Seong Hoon Seo 외. *QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference*. [arXiv:2612.44512](https://arxiv.org/abs/2612.44512) — 분야: cs.LG, cs.AR

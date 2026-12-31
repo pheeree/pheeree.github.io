@@ -19157,5 +19157,80 @@
    "cs.CL",
    "stat.ML"
   ]
+ },
+ "2610.41825": {
+  "title": "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn",
+  "authors": [
+   "Dezhen Lu",
+   "Runguo Li",
+   "Zixiang Ni",
+   "Yuchen Tang",
+   "Xingquan Kong",
+   "Jiaxing Yang",
+   "Jiarui Guo",
+   "Lingxiang Gao"
+  ],
+  "published": "2026-10-30",
+  "categories": [
+   "cs.DC"
+  ]
+ },
+ "2612.27635": {
+  "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+  "authors": [
+   "Zhenyu Feng"
+  ],
+  "published": "2026-12-16",
+  "categories": [
+   "cs.CL"
+  ]
+ },
+ "2611.26857": {
+  "title": "CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache",
+  "authors": [
+   "Junyi Luo",
+   "Xinting Jiang",
+   "Ruichen Qi",
+   "Gregory Kielian",
+   "Quan Cheng",
+   "Mehdi Saligane"
+  ],
+  "published": "2026-11-19",
+  "categories": [
+   "cs.AR"
+  ]
+ },
+ "2403.00745": {
+  "title": "AtP*: An efficient and scalable method for localizing LLM behaviour to components",
+  "authors": [
+   "János Kramár",
+   "Tom Lieberum",
+   "Rohin Shah",
+   "Neel Nanda"
+  ],
+  "published": "2024-03-01",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2609.36322": {
+  "title": "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
+  "authors": [
+   "Xingyu Zhu",
+   "Pu",
+   "Yi",
+   "Ziheng Cheng",
+   "Ang Lv",
+   "Jing Liu",
+   "Lexing Ying",
+   "Yiyuan Ma",
+   "Xin Dong"
+  ],
+  "published": "2026-09-28",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ]
  }
 }

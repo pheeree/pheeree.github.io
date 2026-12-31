@@ -1,6 +1,25 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2026-12-31-rope-key-quantization-harmonics-origin-gauge:
+  title: "바뀌는 답은 0%, 어긋난 답은 1.99% — RoPE 키 양자화 오차의 주파수를 미리 계산한 논문에서, 격자를 돌려 없앤 신호와 남은 손상, 그리고 AUC 0.94가 답하는 물음"
+  central:
+    id: "2612.27635"
+    title: "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance"
+    authors: "Zhenyu Feng"
+    keywords: "cs.CL"
+    url: "https://arxiv.org/abs/2612.27635"
+  referenced:
+    - { id: "2403.00745", title: "AtP*: An efficient and scalable method for localizing LLM behaviour to components", authors: "János Kramár 외", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2403.00745" }
+    - { id: "2407.09141", title: "Accuracy is Not All You Need", authors: "Abhinav Dutta 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2407.09141" }
+    - { id: "2412.20185", title: "DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization", authors: "Yeonhong Park 외", keywords: "cs.LG", url: "https://arxiv.org/abs/2412.20185" }
+    - { id: "2512.21326", title: "Measuring all the noises of LLM Evals", authors: "Sida I. Wang", keywords: "cs.LG, cs.AI, cs.CL, stat.ML", url: "https://arxiv.org/abs/2512.21326" }
+    - { id: "2606.11244", title: "SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving", authors: "Hongyuan Liu 외", keywords: "cs.AR, cs.AI", url: "https://arxiv.org/abs/2606.11244" }
+    - { id: "2609.36322", title: "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression", authors: "Xingyu Zhu 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2609.36322" }
+    - { id: "2610.41825", title: "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn", authors: "Dezhen Lu 외", keywords: "cs.DC", url: "https://arxiv.org/abs/2610.41825" }
+    - { id: "2611.26857", title: "CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache", authors: "Junyi Luo 외", keywords: "cs.AR", url: "https://arxiv.org/abs/2611.26857" }
+    - { id: "2612.03029", title: "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error", authors: "Shrey Shah, Rohith Kukkala", keywords: "cs.LG", url: "https://arxiv.org/abs/2612.03029" }
+
 2026-12-30-queso-recovery-test-set-resolution:
   title: "칸 하나로는 1배, 아홉 칸을 모으면 8대 1 — QUESO의 보정 이득을 시험 집합의 해상도에 대 보면, 그리고 '4비트에 2점 안쪽'이라는 동등 주장이 재는 것"
   central:
