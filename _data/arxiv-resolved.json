@@ -19232,5 +19232,109 @@
    "cs.LG",
    "cs.AI"
   ]
+ },
+ "2610.18085": {
+  "title": "Same Function, Different Trajectory: No Standard Optimizer Is Equivariant to Transformer Reparameterization",
+  "authors": [
+   "Bum Jun Kim"
+  ],
+  "published": "2026-10-13",
+  "categories": [
+   "cs.LG",
+   "cs.NE"
+  ]
+ },
+ "2612.22004": {
+  "title": "Same Function, Different Edits",
+  "authors": [
+   "Haoqi Wang",
+   "Yujie Cui",
+   "Bo Li"
+  ],
+  "published": "2026-12-14",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "1703.04933": {
+  "title": "Sharp Minima Can Generalize For Deep Nets",
+  "authors": [
+   "Laurent Dinh",
+   "Razvan Pascanu",
+   "Samy Bengio",
+   "Yoshua Bengio"
+  ],
+  "published": "2017-03-15",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2611.02052": {
+  "title": "Same Function, Different Gradients: Evaluating Gradient Reliability under Reparameterization",
+  "authors": [
+   "Bum Jun Kim"
+  ],
+  "published": "2026-11-01",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2407.06483": {
+  "title": "Composable Interventions for Language Models",
+  "authors": [
+   "Arinbjorn Kolbeinsson",
+   "Kyle O'Brien",
+   "Tianjin Huang",
+   "Shanghua Gao",
+   "Shiwei Liu",
+   "Jonathan Richard Schwarz",
+   "Anurag Vaidya",
+   "Faisal Mahmood",
+   "Marinka Zitnik",
+   "Tianlong Chen",
+   "Thomas Hartvigsen"
+  ],
+  "published": "2024-07-09",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ]
+ },
+ "2103.04514": {
+  "title": "Nondeterminism and Instability in Neural Network Optimization",
+  "authors": [
+   "Cecilia Summers",
+   "Michael J. Dinneen"
+  ],
+  "published": "2021-03-08",
+  "categories": [
+   "cs.LG"
+  ]
+ },
+ "2609.29587": {
+  "title": "Sequential knowledge editing breaks a model's ability to tell good evidence from bad, without costing it accuracy",
+  "authors": [
+   "Atul Anand"
+  ],
+  "published": "2026-08-31",
+  "categories": [
+   "cs.AI"
+  ]
+ },
+ "2605.26670": {
+  "title": "The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models",
+  "authors": [
+   "Zheng Wang",
+   "Kaixuan Zhang",
+   "Wanfang Chen",
+   "Jingwen Zhang",
+   "Xiaonan Lu"
+  ],
+  "published": "2026-05-26",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ]
  }
 }

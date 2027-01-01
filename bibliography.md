@@ -6,6 +6,20 @@ permalink: /bibliography/
 
 이 페이지는 각 글이 인용한 논문의 서지정보와 원문 링크를 모은다. `scripts/build_citations.py` 가 자동 생성하며 발행 때마다 갱신된다.
 
+## [2027-01-01] 몇 개가 바뀔지는 여섯 칸 모두, 몇 개를 잃을지는 0.06 — 함수가 같은 두 모델에 같은 편집을 했을 때 첫 층의 눈금이 맞힌 것과, 배치 순서만 바꿔도 생기는 42건
+
+- **중심**: Haoqi Wang 외. *Same Function, Different Edits*. [arXiv:2612.22004](https://arxiv.org/abs/2612.22004) — 분야: cs.LG, cs.CL
+- Laurent Dinh 외. *Sharp Minima Can Generalize For Deep Nets*. [arXiv:1703.04933](https://arxiv.org/abs/1703.04933) — 분야: cs.LG
+- Cecilia Summers, Michael J. Dinneen. *Nondeterminism and Instability in Neural Network Optimization*. [arXiv:2103.04514](https://arxiv.org/abs/2103.04514) — 분야: cs.LG
+- Arinbjorn Kolbeinsson 외. *Composable Interventions for Language Models*. [arXiv:2407.06483](https://arxiv.org/abs/2407.06483) — 분야: cs.LG, cs.CL
+- Zheng Wang 외. *The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models*. [arXiv:2605.26670](https://arxiv.org/abs/2605.26670) — 분야: cs.CL, cs.AI
+- Atul Anand. *Sequential knowledge editing breaks a model's ability to tell good evidence from bad, without costing it accuracy*. [arXiv:2609.29587](https://arxiv.org/abs/2609.29587) — 분야: cs.AI
+- Xingyu Zhu 외. *Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression*. [arXiv:2609.36322](https://arxiv.org/abs/2609.36322) — 분야: cs.LG, cs.AI
+- Bum Jun Kim. *Same Function, Different Trajectory: No Standard Optimizer Is Equivariant to Transformer Reparameterization*. [arXiv:2610.18085](https://arxiv.org/abs/2610.18085) — 분야: cs.LG, cs.NE
+- Dezhen Lu 외. *Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn*. [arXiv:2610.41825](https://arxiv.org/abs/2610.41825) — 분야: cs.DC
+- Bum Jun Kim. *Same Function, Different Gradients: Evaluating Gradient Reliability under Reparameterization*. [arXiv:2611.02052](https://arxiv.org/abs/2611.02052) — 분야: cs.LG
+- Shrey Shah, Rohith Kukkala. *Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error*. [arXiv:2612.03029](https://arxiv.org/abs/2612.03029) — 분야: cs.LG
+
 ## [2026-12-31] 바뀌는 답은 0%, 어긋난 답은 1.99% — RoPE 키 양자화 오차의 주파수를 미리 계산한 논문에서, 격자를 돌려 없앤 신호와 남은 손상, 그리고 AUC 0.94가 답하는 물음
 
 - **중심**: Zhenyu Feng. *Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance*. [arXiv:2612.27635](https://arxiv.org/abs/2612.27635) — 분야: cs.CL

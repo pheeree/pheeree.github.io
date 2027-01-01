@@ -126,6 +126,8 @@ permalink: /concepts/
 
 **디코더 코사인 매칭** — 두 SAE가 같은 개념을 배웠는지 확인할 때, 특징의 인덱스는 학습마다 뒤섞이므로 이름으로는 맞출 수 없고 **디코더 열벡터의 방향을** 견줘요. 열벡터를 단위 길이로 정규화해 두면 코사인 유사도가 내적과 같아지고, 두 방향이 이루는 각이 작을수록 1에 가깝습니다. 임계값을 넘으면 "같은 특징"으로 세는데, 그 임계값이 얼마여야 하는가는 **관행으로 정해져 있을 뿐 원리로 정해져 있지 않아요**. [09-24](https://pheeree.github.io/2026/09/24/sae-unstable-features-reproducible-subspaces/)
 
+**재매개변수화 (reparameterization)** — 모델이 계산하는 함수는 그대로 두고 가중치만 다른 값으로 바꾸는 변환이에요. 뉴런의 순서를 바꾸는 순열, 한 층을 $$s$$로 나누고 다음 층에 $$s$$를 곱하는 채널 배율, 표상 공간의 회전이 대표적이에요. SmoothQuant와 AWQ의 준비 단계도 채널 배율을 옮기는 재매개변수화예요. 함수가 같아도 가중치나 중간 활성값의 좌표에서 계산하는 양(노름, 기울기 크기, 은닉 상태의 코사인, 2차 모멘트의 고유값)은 달라질 수 있어서, 눈금이 함수를 재는지 좌표를 재는지 가리는 대조군으로 쓸 수 있어요. [11-07](https://pheeree.github.io/2026/11/07/slicegpt-low-variance-directions-gauge/) · [01-01](https://pheeree.github.io/2027/01/01/same-function-different-edits-coordinate-gauge/)
+
 ---
 
 ## 모델 구조

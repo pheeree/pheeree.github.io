@@ -1,6 +1,26 @@
 # 자동 생성 — scripts/build_citations.py. 직접 편집 금지.
 # 글별 서지정보 + 원문 링크. 포스트 발행 때마다 갱신.
 
+2027-01-01-same-function-different-edits-coordinate-gauge:
+  title: "몇 개가 바뀔지는 여섯 칸 모두, 몇 개를 잃을지는 0.06 — 함수가 같은 두 모델에 같은 편집을 했을 때 첫 층의 눈금이 맞힌 것과, 배치 순서만 바꿔도 생기는 42건"
+  central:
+    id: "2612.22004"
+    title: "Same Function, Different Edits"
+    authors: "Haoqi Wang 외"
+    keywords: "cs.LG, cs.CL"
+    url: "https://arxiv.org/abs/2612.22004"
+  referenced:
+    - { id: "1703.04933", title: "Sharp Minima Can Generalize For Deep Nets", authors: "Laurent Dinh 외", keywords: "cs.LG", url: "https://arxiv.org/abs/1703.04933" }
+    - { id: "2103.04514", title: "Nondeterminism and Instability in Neural Network Optimization", authors: "Cecilia Summers, Michael J. Dinneen", keywords: "cs.LG", url: "https://arxiv.org/abs/2103.04514" }
+    - { id: "2407.06483", title: "Composable Interventions for Language Models", authors: "Arinbjorn Kolbeinsson 외", keywords: "cs.LG, cs.CL", url: "https://arxiv.org/abs/2407.06483" }
+    - { id: "2605.26670", title: "The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models", authors: "Zheng Wang 외", keywords: "cs.CL, cs.AI", url: "https://arxiv.org/abs/2605.26670" }
+    - { id: "2609.29587", title: "Sequential knowledge editing breaks a model's ability to tell good evidence from bad, without costing it accuracy", authors: "Atul Anand", keywords: "cs.AI", url: "https://arxiv.org/abs/2609.29587" }
+    - { id: "2609.36322", title: "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression", authors: "Xingyu Zhu 외", keywords: "cs.LG, cs.AI", url: "https://arxiv.org/abs/2609.36322" }
+    - { id: "2610.18085", title: "Same Function, Different Trajectory: No Standard Optimizer Is Equivariant to Transformer Reparameterization", authors: "Bum Jun Kim", keywords: "cs.LG, cs.NE", url: "https://arxiv.org/abs/2610.18085" }
+    - { id: "2610.41825", title: "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn", authors: "Dezhen Lu 외", keywords: "cs.DC", url: "https://arxiv.org/abs/2610.41825" }
+    - { id: "2611.02052", title: "Same Function, Different Gradients: Evaluating Gradient Reliability under Reparameterization", authors: "Bum Jun Kim", keywords: "cs.LG", url: "https://arxiv.org/abs/2611.02052" }
+    - { id: "2612.03029", title: "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error", authors: "Shrey Shah, Rohith Kukkala", keywords: "cs.LG", url: "https://arxiv.org/abs/2612.03029" }
+
 2026-12-31-rope-key-quantization-harmonics-origin-gauge:
   title: "바뀌는 답은 0%, 어긋난 답은 1.99% — RoPE 키 양자화 오차의 주파수를 미리 계산한 논문에서, 격자를 돌려 없앤 신호와 남은 손상, 그리고 AUC 0.94가 답하는 물음"
   central:

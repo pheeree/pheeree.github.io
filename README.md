@@ -13,6 +13,7 @@
 ## 글 목록
 
 <!-- POSTS:START -->
+- 2027-01-01 — [몇 개가 바뀔지는 여섯 칸 모두, 몇 개를 잃을지는 0.06 — 함수가 같은 두 모델에 같은 편집을 했을 때 첫 층의 눈금이 맞힌 것과, 배치 순서만 바꿔도 생기는 42건](https://pheeree.github.io/2027/01/01/same-function-different-edits-coordinate-gauge/)
 - 2026-12-31 — [바뀌는 답은 0%, 어긋난 답은 1.99% — RoPE 키 양자화 오차의 주파수를 미리 계산한 논문에서, 격자를 돌려 없앤 신호와 남은 손상, 그리고 AUC 0.94가 답하는 물음](https://pheeree.github.io/2026/12/31/rope-key-quantization-harmonics-origin-gauge/)
 - 2026-12-30 — [칸 하나로는 1배, 아홉 칸을 모으면 8대 1 — QUESO의 보정 이득을 시험 집합의 해상도에 대 보면, 그리고 '4비트에 2점 안쪽'이라는 동등 주장이 재는 것](https://pheeree.github.io/2026/12/30/queso-recovery-test-set-resolution/)
 - 2026-12-29 — [부분의 합은 5.6배, 실제는 1 — TRecQ-DM에서 국소 손실이 화질과 엇갈리는 까닭과, 차이가 작을 때만 갈라서는 PSNR과 LPIPS](https://pheeree.github.io/2026/12/29/trecq-dm-transition-risk-cross-term-gauge/)
