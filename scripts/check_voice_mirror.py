@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""무색의 거울 — 드래프트를 외부 어휘 사전과 구조 신호에 대 보는 비차단 보고.
+"""무색의 거울 — 드래프트를 우리 목록·외부 어휘 사전·구조 신호에 대 보는 비차단 보고.
 
-1. 어휘: im-not-ai 어휘 사전(scripts/data/im-not-ai/, MIT)에 걸린 말과 그 항목의
-   "바꿀 때·둘 때·처방"을 나란히 보여 준다. 금지 목록이 아니다 — 고칠지는 문맥으로 정한다.
-2. 구조: 부정 대구 연쇄, 대시(—) 밀도, 문장으로 끝나는 소제목.
+1. 살펴 쓰는 말: voice.md §5 "살펴 쓰는 말" 표에 있는 말의 쓰임을 모두 줄 번호로 보여 준다.
+   금지가 아니다 — 쓰임마다 그 문장에서 가리키는 관계의 이름이 따로 있는지 본다.
+2. 어휘: im-not-ai 어휘 사전(scripts/data/im-not-ai/, MIT)에 걸린 말과 그 항목의
+   "바꿀 때·둘 때·처방"을 나란히 보여 준다. 1이 이미 보고한 쓰임은 빼고 센다.
+3. 구조: 부정 대구 연쇄, 대시(—) 밀도, 문장으로 끝나는 소제목.
 
 voice_lint가 잘못된 색(거친 커뮤니티 말투)을 잡는다면, 이 스크립트는 무색(누구의 것도
 아닌 평균 말투)을 비춘다. 근거와 운용 원칙은 voice.md, 데이터 출처는 scripts/data/im-not-ai/NOTICE.md.
@@ -17,6 +19,10 @@ import re
 from pathlib import Path
 
 LEXICON = Path(__file__).resolve().parent / "data" / "im-not-ai" / "lexicon.json"
+VOICE = Path(__file__).resolve().parent.parent / "voice.md"
+WATCH_HEADING = "#### 살펴 쓰는 말"
+WATCH_LIMIT = 3  # voice.md §5 — 한 편에 세 번째 쓰임부터 남발 신호
+PARTICLES = "이|을|은|의|으로|로|에|에서|도|만"  # '과'는 뺀다 — "결과"가 '결'로 잡힌다
 SKIP_PREFIXES = ("[^", "|", ">", "{:")  # 각주 정의(원문 인용)·표·블록인용(앞 글 인용)·kramdown 지시자
 # "뿐(만) 아니라"는 더하기라 대구가 아니고, "아니라고·아니라면"은 인용·조건이다
 NEGATION = re.compile(r"(?<!뿐 )(?<!뿐만 )(?<!뿐)아니라(?![고면는])|것이 아니|것은 아니")
@@ -58,7 +64,43 @@ def prose_lines(path):
     return out
 
 
-def lexicon_hits(lines, genre):
+def watch_pattern(term):
+    """'닿-'처럼 붙임표로 끝나면 어간(활용형 모두), 한 글자 명사는 조사 붙은 꼴까지만(결과·겹치다 제외)."""
+    if term.endswith("-"):
+        return re.compile(re.escape(term[:-1]))
+    if len(term) == 1:
+        return re.compile(rf"(?<![가-힣]){term}(?:{PARTICLES})?(?![가-힣])")
+    return re.compile(re.escape(term))
+
+
+def watch_terms():
+    """voice.md '살펴 쓰는 말' 표 → [(말, 정규식, 그대로 두는 경우, 대신하던 관계)]. 첫 행은 머리글."""
+    lines = VOICE.read_text(encoding="utf-8").splitlines()
+    start = next((i for i, s in enumerate(lines) if s.startswith(WATCH_HEADING)), len(lines))
+    rows = []
+    for s in lines[start + 1:]:
+        if s.startswith("#"):
+            break
+        if s.startswith("|") and not s.startswith("|---"):
+            rows.append([c.strip() for c in s.strip().strip("|").split("|")])
+    return [(r[0], watch_pattern(r[0]), r[1], r[2]) for r in rows[1:]]
+
+
+def watch_hits(lines, terms):
+    """말마다 쓰임 [(줄, 예문)], 그리고 어휘 사전 보고에서 뺄 줄별 글자 구간."""
+    watched, covered = [], {}
+    for term, rx, keep, relation in terms:
+        uses = []
+        for n, text, _ in lines:
+            for m in rx.finditer(text):
+                uses.append((n, text[max(0, m.start() - 18): m.end() + 18]))
+                covered.setdefault(n, []).append(m.span())
+        if uses:
+            watched.append((term, keep, relation, uses))
+    return watched, covered
+
+
+def lexicon_hits(lines, genre, covered):
     data = json.loads(LEXICON.read_text(encoding="utf-8"))
     hits = []
     for e in data["entries"]:
@@ -75,6 +117,8 @@ def lexicon_hits(lines, genre):
             if rx_ex and rx_ex.search(text):
                 continue
             for m in rx.finditer(text):
+                if any(a < m.end() and m.start() < b for a, b in covered.get(n, ())):
+                    continue  # '살펴 쓰는 말'이 이미 보고한 쓰임
                 found.append((n, text[max(0, m.start() - 18): m.end() + 18]))
         if found:
             hits.append((e, found))
@@ -98,14 +142,26 @@ def structure_signals(lines):
 
 def report(path, genre, summary):
     lines = prose_lines(path)
-    meta, hits = lexicon_hits(lines, genre)
+    watched, covered = watch_hits(lines, watch_terms())
+    meta, hits = lexicon_hits(lines, genre, covered)
     neg, chains, dashes, headings = structure_signals(lines)
     warns = [bool(chains), len(dashes) > DASH_LIMIT, len(headings) > HEADING_LIMIT]
+    over = sum(1 for w in watched if len(w[3]) >= WATCH_LIMIT)
 
-    print(f"═══ {path.name} — 어휘 {len(hits)}종 {sum(len(f) for _, f in hits)}회 · 구조 경고 {sum(warns)}건 "
+    print(f"═══ {path.name} — 살펴 쓰는 말 {sum(len(w[3]) for w in watched)}회(⚠ {over}종) · "
+          f"어휘 {len(hits)}종 {sum(len(f) for _, f in hits)}회 · 구조 경고 {sum(warns)}건 "
           f"(사전 v{meta['version']}, 장르 '{genre}')")
     if summary:
         return
+    if watched:
+        print("\n[살펴 쓰는 말] voice.md §5 — 금지가 아니다. 쓰임마다 그 문장에서 이 말이 가리키는 관계의 "
+              "이름을 찾고, 그 이름이 이 말이면 둔다. 한 대체어로 돌려 막지 않는다.")
+        for term, keep, relation, uses in watched:
+            mark = "⚠" if len(uses) >= WATCH_LIMIT else "·"
+            print(f"\n  {mark} {term} — {len(uses)}회 (줄 {', '.join(str(n) for n, _ in uses)})")
+            print(f"    예: …{uses[0][1]}…")
+            print(f"    그대로 둘 때: {keep}")
+            print(f"    표본에서 대신하던 관계: {relation}")
     if hits:
         print("\n[어휘] 걸린 말 — '바꿀 때'에 해당할 때만 고친다. 일괄 치환 금지, 고치면서 새 티를 넣지 않는다.")
         for e, found in hits:
