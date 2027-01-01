@@ -19,6 +19,9 @@
   원리로 쌓이는 살아있는 파일. 핵심 원리: 의식은 정직하게 문장은 매일 새로
   (전례문 금지), 비유는 역번역되어야 산다, 기호는 말로 한 번, 최근 글은
   내용의 이웃이지 문체의 거울이 아니다.
+- 기계 점검은 둘이다. 잘못된 색은 knowledge-mind `scripts/voice_lint.py`, 무색은
+  `scripts/check_voice_mirror.py`(외부 어휘 사전 im-not-ai + 구조 신호, 비차단 보고 —
+  금지 목록이 아니라 거울).
 
 잘못된 색 판별의 단일 출처는 백엔드 지식 저장소 `knowledge-mind`의 `voice.md`
 (우물 지도)·`ethos.md`. 글의 성격·구조 규약은 `blog-daily-cycle` 스킬에.
