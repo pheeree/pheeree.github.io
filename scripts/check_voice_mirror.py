@@ -3,9 +3,11 @@
 
 1. 살펴 쓰는 말: voice.md §5 "살펴 쓰는 말" 표에 있는 말의 쓰임을 모두 줄 번호로 보여 준다.
    금지가 아니다 — 쓰임마다 그 문장에서 가리키는 관계의 이름이 따로 있는지 본다.
-2. 어휘: im-not-ai 어휘 사전(scripts/data/im-not-ai/, MIT)에 걸린 말과 그 항목의
+2. 비교: '비교-'·'견주-'가 든 문장 가운데 비교 상대 표지(와·과·보다·대비·끼리·사이)가
+   문장 안에 없는 것(voice.md §8 "비교는 양쪽을 문장 안에"). "무엇과 무엇"은 자리 표시라 상대로 치지 않는다.
+3. 어휘: im-not-ai 어휘 사전(scripts/data/im-not-ai/, MIT)에 걸린 말과 그 항목의
    "바꿀 때·둘 때·처방"을 나란히 보여 준다. 1이 이미 보고한 쓰임은 빼고 센다.
-3. 구조: 부정 대구 연쇄, 대시(—) 밀도, 문장으로 끝나는 소제목.
+4. 구조: 부정 대구 연쇄, 대시(—) 밀도, 문장으로 끝나는 소제목.
 
 voice_lint가 잘못된 색(거친 커뮤니티 말투)을 잡는다면, 이 스크립트는 무색(누구의 것도
 아닌 평균 말투)을 비춘다. 근거와 운용 원칙은 voice.md, 데이터 출처는 scripts/data/im-not-ai/NOTICE.md.
@@ -30,6 +32,12 @@ DECLARATIVE_END = re.compile(r"(다|요|죠|니다)[.!]?$")
 CHAIN_GAP = 2      # 부정 대구 두 번이 문장 두 개 이내로 붙으면 연쇄로 본다
 DASH_LIMIT = 2     # 상류 J-3 권고: 문서당 1~2회
 HEADING_LIMIT = 1  # 상류 C-13: 문서당 1회는 허용, 2회부터
+COMPARE = re.compile(r"견주|비교")
+# 비교 상대를 가리키는 표지. '결과 '의 '과'는 빼고, 숫자·기호 뒤 '와·과'(46.3%와)도 잡힌다
+COUNTERPART = re.compile(r"(?<!결)[와과]의?\s|보다|에 비해|에 견주|대비|끼리|사이|전후|마다|\s대\s|\s간의?\s"
+                         r"|(?<![가-힣])(?:둘|두\s|세\s|네\s)")  # ' 간 '은 앞 공백 필수 — '시간'이 잡히지 않게
+PLACEHOLDER = re.compile(r"무엇과 무엇")  # 의제 문장 "무엇과 무엇을 견주는지가…" — 양쪽의 이름이 아니다
+METHOD = re.compile(r"(?:쌍체|짝|쌍|paired|다중|사후)\s?비교")  # 통계 방법의 이름이지 비교 주장이 아니다
 
 
 def dash_count(text, is_title):
@@ -126,11 +134,37 @@ def lexicon_hits(lines, genre, covered):
     return data["meta"], hits
 
 
-def structure_signals(lines):
-    sentences = []  # (줄 번호, 문장) — 소제목 제외
+def sentences_of(lines, kinds=("prose",)):
+    """(줄 번호, 문장) — 산문은 문장으로 나누고, 제목·소제목은 한 줄을 한 문장으로."""
+    out = []
     for n, text, kind in lines:
         if kind == "prose":
-            sentences += [(n, s) for s in re.split(r"(?<=[.!?])\s+", text) if s]
+            out += [(n, s) for s in re.split(r"(?<=[.!?])\s+", text) if s]
+        elif kind in kinds:
+            out.append((n, text))
+    return out
+
+
+def compare_gaps(lines):
+    """비교 상대 표지가 그 문장에도 바로 앞 문장에도 없는 비교 문장 [(줄, 문장, 의제 문장 인용인가)].
+
+    voice.md §8 ①: 비교한 대상들은 문장 안에, 바로 앞 문장에 있으면 되풀이하지 않는다.
+    소제목·제목은 앞 문장에 기대지 않는다. 판단은 글쓴이 몫이다.
+    """
+    out, prev = [], ""
+    for n, text, kind in lines:
+        units = [x for x in re.split(r"(?<=[.!?])\s+", text) if x] if kind == "prose" else [text]
+        for s in units:
+            window = PLACEHOLDER.sub("", s if kind != "prose" else prev + " " + s)
+            if COMPARE.search(METHOD.sub("", s)) and not COUNTERPART.search(window):
+                out.append((n, s, bool(PLACEHOLDER.search(s))))
+            if kind == "prose":
+                prev = s
+    return out
+
+
+def structure_signals(lines):
+    sentences = sentences_of(lines)  # 소제목 제외
     neg = [k for k, (_, s) in enumerate(sentences) if NEGATION.search(s)]
     chains = [(sentences[a][0], sentences[b][0]) for a, b in zip(neg, neg[1:]) if b - a <= CHAIN_GAP]
     dashes = [n for n, text, kind in lines for _ in range(dash_count(text, kind == "title"))]
@@ -143,13 +177,14 @@ def structure_signals(lines):
 def report(path, genre, summary):
     lines = prose_lines(path)
     watched, covered = watch_hits(lines, watch_terms())
+    gaps = compare_gaps(lines)
     meta, hits = lexicon_hits(lines, genre, covered)
     neg, chains, dashes, headings = structure_signals(lines)
     warns = [bool(chains), len(dashes) > DASH_LIMIT, len(headings) > HEADING_LIMIT]
     over = sum(1 for w in watched if len(w[3]) >= WATCH_LIMIT)
 
     print(f"═══ {path.name} — 살펴 쓰는 말 {sum(len(w[3]) for w in watched)}회(⚠ {over}종) · "
-          f"어휘 {len(hits)}종 {sum(len(f) for _, f in hits)}회 · 구조 경고 {sum(warns)}건 "
+          f"비교 상대 확인 {len(gaps)}문장 · 어휘 {len(hits)}종 {sum(len(f) for _, f in hits)}회 · 구조 경고 {sum(warns)}건 "
           f"(사전 v{meta['version']}, 장르 '{genre}')")
     if summary:
         return
@@ -162,6 +197,12 @@ def report(path, genre, summary):
             print(f"    예: …{uses[0][1]}…")
             print(f"    그대로 둘 때: {keep}")
             print(f"    표본에서 대신하던 관계: {relation}")
+    if gaps:
+        print("\n[비교] voice.md §8 — 문장 안에 비교 상대가 보이지 않는 비교. 바로 앞 문장에 양쪽이 있으면 둔다. "
+              "없으면 비교한 대상들, 지표, 맞춘 조건을 적는다.")
+        for n, sent, quoted in gaps:
+            tail = " ← 의제 문장 인용: 인용 대신 이 글이 비교한 두 대상과 지표를" if quoted else ""
+            print(f"  줄 {n}: {sent[:110]}{'…' if len(sent) > 110 else ''}{tail}")
     if hits:
         print("\n[어휘] 걸린 말 — '바꿀 때'에 해당할 때만 고친다. 일괄 치환 금지, 고치면서 새 티를 넣지 않는다.")
         for e, found in hits:
